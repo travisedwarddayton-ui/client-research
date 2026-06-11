@@ -1,0 +1,13 @@
+{
+  "name": "client-research",
+  "version": "1.0.0",
+  "description": "Scrape public customer reviews and mine them for service gaps",
+  "type": "commonjs",
+  "scripts": {
+    "scrape": "node scrapers/google_maps_reviews.mjs"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
