@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "aston-martin-newport-beach",
+    "name": "Aston Martin Newport Beach",
+    "brands": "Aston Martin",
+    "city": "Newport Coast",
+    "state": "CA",
+    "maps_query": "Aston Martin Newport Beach, 7776 E Coast Hwy, Newport Coast, CA 92657",
+    "status": "ok",
+    "resolved": "Aston Martin Newport Beach",
+    "total": 118,
+    "neg": 10,
+    "dist": {
+      "1": 9,
+      "2": 1,
+      "4": 1,
+      "5": 107
+    }
+  },
+  {
+    "slug": "lamborghini-beverly-hills",
+    "name": "Lamborghini Beverly Hills",
+    "brands": "Lamborghini",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "maps_query": "Lamborghini Beverly Hills, 8423 Wilshire Blvd, Beverly Hills, CA 90211",
+    "status": "ok",
+    "resolved": "Lamborghini Beverly Hills",
+    "total": 178,
+    "neg": 10,
+    "dist": {
+      "1": 9,
+      "2": 2,
+      "3": 2,
+      "4": 6,
+      "5": 159
+    }
+  },
+  {
+    "slug": "maserati-of-santa-monica",
+    "name": "Maserati of Santa Monica",
+    "brands": "Maserati",
+    "city": "Santa Monica",
+    "state": "CA",
+    "maps_query": "Maserati of Santa Monica, 1820 Santa Monica Blvd, Santa Monica, CA 90404",
+    "status": "ok",
+    "resolved": "Maserati of Santa Monica",
+    "total": 320,
+    "neg": 65,
+    "dist": {
+      "1": 60,
+      "2": 7,
+      "3": 5,
+      "4": 11,
+      "5": 237
+    }
+  },
+  {
+    "slug": "ferrari-dallas",
+    "name": "Ferrari Dallas",
+    "brands": "Ferrari",
+    "city": "Plano",
+    "state": "TX",
+    "maps_query": "Ferrari Dallas, 6300 International Parkway, Plano, TX 75093",
+    "status": "ok",
+    "resolved": "Ferrari Dallas",
+    "total": 323,
+    "neg": 17,
+    "dist": {
+      "1": 12,
+      "2": 4,
+      "3": 3,
+      "4": 14,
+      "5": 290
+    }
+  },
+  {
+    "slug": "aston-martin-dallas",
+    "name": "Aston Martin Dallas",
+    "brands": "Aston Martin",
+    "city": "Dallas",
+    "state": "TX",
+    "maps_query": "Aston Martin Dallas, 5300 Lemmon Avenue, Dallas, TX 75209",
+    "status": "ok",
+    "resolved": "Aston Martin Dallas",
+    "total": 106,
+    "neg": 4,
+    "dist": {
+      "1": 4,
+      "2": 1,
+      "4": 3,
+      "5": 98
+    }
+  },
+  {
+    "slug": "lamborghini-houston",
+    "name": "Lamborghini Houston",
+    "brands": "Lamborghini",
+    "city": "Houston",
+    "state": "TX",
+    "maps_query": "Lamborghini Houston, 13921 North Freeway, Houston, TX 77090",
+    "status": "ok",
+    "resolved": "Lamborghini Houston",
+    "total": 386,
+    "neg": 43,
+    "dist": {
+      "1": 35,
+      "2": 6,
+      "3": 8,
+      "4": 21,
+      "5": 316
+    }
+  }
+]

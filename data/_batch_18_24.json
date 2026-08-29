@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "ferrari-of-long-island",
+    "name": "Ferrari of Long Island",
+    "brands": "Ferrari",
+    "city": "Plainview",
+    "state": "NY",
+    "maps_query": "Ferrari of Long Island, 65 South Service Road, Plainview, NY 11803",
+    "status": "ok",
+    "resolved": "Ferrari of Long Island",
+    "total": 351,
+    "neg": 35,
+    "dist": {
+      "1": 33,
+      "2": 6,
+      "3": 8,
+      "4": 16,
+      "5": 288
+    }
+  },
+  {
+    "slug": "ferrari-new-york",
+    "name": "Ferrari New York",
+    "brands": "Ferrari",
+    "city": "New York",
+    "state": "NY",
+    "maps_query": "Ferrari New York, 410 Park Avenue, New York, NY 10022",
+    "status": "ok",
+    "resolved": "Ferrari New York",
+    "total": 177,
+    "neg": 34,
+    "dist": {
+      "1": 32,
+      "2": 2,
+      "3": 8,
+      "4": 20,
+      "5": 115
+    }
+  },
+  {
+    "slug": "manhattan-motorcars",
+    "name": "Manhattan Motorcars",
+    "brands": "Porsche/Bentley/Lamborghini/Rolls-Royce/Bugatti",
+    "city": "New York",
+    "state": "NY",
+    "maps_query": "Manhattan Motorcars, 711 11th Avenue, New York, NY 10019",
+    "status": "ok",
+    "resolved": "Manhattan Motorcars Inc (711 11th Avenue Showroom)",
+    "total": 40,
+    "neg": 9,
+    "dist": {
+      "1": 7,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 30
+    }
+  },
+  {
+    "slug": "lamborghini-paramus",
+    "name": "Lamborghini Paramus",
+    "brands": "Lamborghini",
+    "city": "Paramus",
+    "state": "NJ",
+    "maps_query": "Lamborghini Paramus, 401 Route 17 South, Paramus, NJ 07652",
+    "status": "ok",
+    "resolved": "Lamborghini Paramus",
+    "total": 239,
+    "neg": 21,
+    "dist": {
+      "1": 21,
+      "2": 1,
+      "3": 4,
+      "4": 7,
+      "5": 206
+    }
+  },
+  {
+    "slug": "bentley-paramus",
+    "name": "Bentley Paramus",
+    "brands": "Bentley/Rolls-Royce",
+    "city": "Paramus",
+    "state": "NJ",
+    "maps_query": "Bentley Paramus, 331 Route 4, Paramus, NJ 07652",
+    "status": "ok",
+    "resolved": "Bentley Paramus",
+    "total": 261,
+    "neg": 19,
+    "dist": {
+      "1": 16,
+      "2": 1,
+      "3": 3,
+      "4": 6,
+      "5": 235
+    }
+  },
+  {
+    "slug": "mclaren-north-jersey",
+    "name": "McLaren North Jersey",
+    "brands": "McLaren",
+    "city": "Ramsey",
+    "state": "NJ",
+    "maps_query": "McLaren North Jersey, 995 Route 17 South, Ramsey, NJ 07446",
+    "status": "ok",
+    "resolved": "McLaren North Jersey",
+    "total": 203,
+    "neg": 12,
+    "dist": {
+      "1": 9,
+      "2": 3,
+      "4": 4,
+      "5": 187
+    }
+  }
+]

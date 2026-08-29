@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "lamborghini-las-vegas",
+    "name": "Lamborghini Las Vegas",
+    "brands": "Lamborghini",
+    "city": "Henderson",
+    "state": "NV",
+    "maps_query": "Lamborghini Las Vegas, 7738 Eastgate Rd, Henderson, NV 89011",
+    "status": "ok",
+    "resolved": "Lamborghini Las Vegas",
+    "total": 215,
+    "neg": 10,
+    "dist": {
+      "1": 12,
+      "3": 5,
+      "4": 11,
+      "5": 187
+    }
+  },
+  {
+    "slug": "ferrari-of-denver",
+    "name": "Ferrari of Denver",
+    "brands": "Ferrari",
+    "city": "Highlands Ranch",
+    "state": "CO",
+    "maps_query": "Ferrari of Denver, 1480 E County Line Rd, Highlands Ranch, CO 80126",
+    "status": "ok",
+    "resolved": "Ferrari of Denver",
+    "total": 211,
+    "neg": 23,
+    "dist": {
+      "1": 16,
+      "2": 5,
+      "3": 4,
+      "4": 8,
+      "5": 178
+    }
+  },
+  {
+    "slug": "lamborghini-seattle",
+    "name": "Lamborghini Seattle",
+    "brands": "Lamborghini",
+    "city": "Bellevue",
+    "state": "WA",
+    "maps_query": "Lamborghini Seattle, 13617 NE 20th St, Bellevue, WA 98005",
+    "status": "ok",
+    "resolved": "Lamborghini Seattle",
+    "total": 158,
+    "neg": 22,
+    "dist": {
+      "1": 24,
+      "2": 2,
+      "3": 2,
+      "4": 9,
+      "5": 121
+    }
+  },
+  {
+    "slug": "ferrari-of-san-francisco",
+    "name": "Ferrari of San Francisco",
+    "brands": "Ferrari",
+    "city": "Mill Valley",
+    "state": "CA",
+    "maps_query": "Ferrari of San Francisco, 595 Redwood Hwy, Mill Valley, CA 94941",
+    "status": "ok",
+    "resolved": "Ferrari of San Francisco",
+    "total": 129,
+    "neg": 7,
+    "dist": {
+      "1": 5,
+      "2": 4,
+      "3": 1,
+      "4": 7,
+      "5": 112
+    }
+  },
+  {
+    "slug": "ferrari-silicon-valley",
+    "name": "Ferrari Silicon Valley",
+    "brands": "Ferrari",
+    "city": "Redwood City",
+    "state": "CA",
+    "maps_query": "Ferrari Silicon Valley, 2750 El Camino Real, Redwood City, CA 94061",
+    "status": "ok",
+    "resolved": "Ferrari Silicon Valley",
+    "total": 285,
+    "neg": 9,
+    "dist": {
+      "1": 5,
+      "2": 1,
+      "3": 5,
+      "4": 13,
+      "5": 261
+    }
+  },
+  {
+    "slug": "mclaren-san-francisco",
+    "name": "McLaren San Francisco",
+    "brands": "McLaren",
+    "city": "Palo Alto",
+    "state": "CA",
+    "maps_query": "McLaren San Francisco, 4192 El Camino Real, Palo Alto, CA 94306",
+    "status": "ok",
+    "resolved": "McLaren San Francisco",
+    "total": 140,
+    "neg": 9,
+    "dist": {
+      "1": 7,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 122
+    }
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "ferrari-beverly-hills",
+    "name": "Ferrari Beverly Hills",
+    "brands": "Ferrari",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "maps_query": "Ferrari Beverly Hills, 9372 Wilshire Blvd, Beverly Hills, CA 90212",
+    "status": "ok",
+    "resolved": "Ferrari Beverly Hills",
+    "total": 147,
+    "neg": 33,
+    "dist": {
+      "1": 34,
+      "2": 3,
+      "3": 1,
+      "4": 5,
+      "5": 104
+    }
+  },
+  {
+    "slug": "lamborghini-newport-beach",
+    "name": "Lamborghini Newport Beach",
+    "brands": "Lamborghini",
+    "city": "Irvine",
+    "state": "CA",
+    "maps_query": "Lamborghini Newport Beach, 44 Auto Center Drive, Irvine, CA 92618",
+    "status": "ok",
+    "resolved": "Lamborghini Newport Beach",
+    "total": 329,
+    "neg": 21,
+    "dist": {
+      "1": 23,
+      "2": 4,
+      "3": 6,
+      "4": 24,
+      "5": 272
+    }
+  },
+  {
+    "slug": "mclaren-beverly-hills",
+    "name": "McLaren Beverly Hills",
+    "brands": "McLaren",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "maps_query": "McLaren Beverly Hills, 8833 W Olympic Blvd, Beverly Hills, CA 90211",
+    "status": "ok",
+    "resolved": "McLaren Beverly Hills",
+    "total": 117,
+    "neg": 8,
+    "dist": {
+      "1": 8,
+      "2": 1,
+      "3": 1,
+      "4": 4,
+      "5": 103
+    }
+  },
+  {
+    "slug": "rolls-royce-beverly-hills",
+    "name": "Rolls-Royce Motor Cars Beverly Hills",
+    "brands": "Rolls-Royce",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "maps_query": "Rolls-Royce Motor Cars Beverly Hills, 8845 W Olympic Blvd, Beverly Hills, CA 90211",
+    "status": "ok",
+    "resolved": "Rolls-Royce Motor Cars Beverly Hills",
+    "total": 182,
+    "neg": 12,
+    "dist": {
+      "1": 11,
+      "2": 4,
+      "3": 4,
+      "4": 15,
+      "5": 148
+    }
+  },
+  {
+    "slug": "bentley-newport-beach",
+    "name": "Bentley Newport Beach",
+    "brands": "Bentley",
+    "city": "Newport Beach",
+    "state": "CA",
+    "maps_query": "Bentley Newport Beach, 445 East Coast Hwy, Newport Beach, CA 92660",
+    "status": "ok",
+    "resolved": "Bentley Newport Beach",
+    "total": 226,
+    "neg": 27,
+    "dist": {
+      "1": 13,
+      "2": 4,
+      "3": 10,
+      "4": 10,
+      "5": 189
+    }
+  },
+  {
+    "slug": "ferrari-of-san-diego",
+    "name": "Ferrari of San Diego",
+    "brands": "Ferrari",
+    "city": "San Diego",
+    "state": "CA",
+    "maps_query": "Ferrari of San Diego, 4611 Mercury St, San Diego, CA 92111",
+    "status": "ok",
+    "resolved": "Ferrari of San Diego",
+    "total": 124,
+    "neg": 8,
+    "dist": {
+      "1": 9,
+      "2": 1,
+      "4": 6,
+      "5": 108
+    }
+  }
+]

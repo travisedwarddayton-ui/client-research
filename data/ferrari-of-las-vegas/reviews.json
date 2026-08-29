@@ -1,0 +1,52 @@
+{
+  "source": "google_maps",
+  "query": "Towbin Motorcars Ferrari of Las Vegas, 5540 W Sahara Ave, Las Vegas, NV 89146",
+  "url": "https://www.google.com/maps/place/Towbin+Ferrari/@36.1448235,-115.2170228,17z/data=!4m8!3m7!1s0x80c8c116e66e8025:0x949431b061422a3e!8m2!3d36.1448235!4d-115.2170228!9m1!1b1!16s%2Fg%2F11t_qxdxt8?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "scrapedAt": "2026-06-18T09:52:19.009Z",
+  "overall": null,
+  "totalExtracted": 7,
+  "reviews": [
+    {
+      "author": "raymond douglas",
+      "rating": 3,
+      "date": "3 months ago",
+      "text": "Been very unimpressed with the service department. Never very friendly and fairly uninformative."
+    },
+    {
+      "author": "Ryan Allen",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "If I could give Rocco more stars I would, he was fantastic to work with! He pulled out all the stops and made this the smoothest transaction we’ve had. Thanks Rocco, you’re amazing! ⭐️⭐️⭐️⭐️⭐️"
+    },
+    {
+      "author": "Tricia Anthony",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Dan Langley puts the experience in Experience Manager. Enjoyed my Lexus for a long time and when it came for something new I immediately fell in love with a Porsche listed at Towbin. I put in a request for info online and was contacted quickly via text by Dan (appreciated text via the random call that always happens while you’re busy.) After learning this would be my first performance sports car purchase, he made it clear he was willing to be a resource for me - even if I didn’t end up buying from him. Very kind but also brilliant long-game move. ;)\n\nDan had the car ready and waiting when I got there and was patient through my looooong test drive and all the questions I had. This was a big purchase for me and I’ll admit I am pretty critical and a bit distrustful of car sales people so I’m probably not the easiest customer. Dan didn’t take anything personally and, dare I say, was perhaps even empathetic. The lack of a DME (rev) report was a big sticking point for me since over revs on a manual Porsche can equal trouble down the road. Knowing this report can only be completed with special equipment, Dan took it down to Trophy Performance, a trusted Porsche specialist, and had the report completed for me the next day which I really appreciated. This car was probably the least expensive one on the lot but I never felt rushed; Dan was patient, professional and willing to share his knowledge and experience with me from start to finish, even helping me get my bluetooth synced up after the purchase was made and helping with aftermarket questions. He also kindly gifted me a nice Ferrari book before I drove off (I had shared how much of a sports car aficionado my dad is) and put my 16 year old step daughter and I behind the wheel of some pretty fancy cars just for fun as we waited to wrap up the sale. I came in with my own financing, but Troy helped us wrap up paperwork and was very personable as well, chatting through the tediousness that can come with all those final signatures.\n\nAll in all- what I’m saying here is - just ask for Dan. He’s great at what he does but also seems like decent human being which does count for something when you’re making a big purchase."
+    },
+    {
+      "author": "Trubbl Show",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Everyone was super friendly. They are changing the battery but also took care of our smog check and registration renewal. They are awesome."
+    },
+    {
+      "author": "Felix Hernandez",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Excellent service, easy access."
+    },
+    {
+      "author": "Aaron Sherfield jr",
+      "rating": 5,
+      "date": "9 months ago",
+      "text": ""
+    },
+    {
+      "author": "Larissa SA",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "google_maps",
+  "query": "Towbin Motorcars Ferrari of Las Vegas, 5540 W Sahara Ave, Las Vegas, NV 89146",
+  "url": "https://www.google.com/maps/place/Towbin+Ferrari/@36.1448235,-115.2170228,17z/data=!4m8!3m7!1s0x80c8c116e66e8025:0x949431b061422a3e!8m2!3d36.1448235!4d-115.2170228!9m1!1b1!16s%2Fg%2F11t_qxdxt8?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "name": "Towbin Ferrari",
+  "negativeCount": 1,
+  "reviews": [
+    {
+      "author": "raymond douglas",
+      "rating": 3,
+      "date": "3 months ago",
+      "text": "Been very unimpressed with the service department. Never very friendly and fairly uninformative."
+    }
+  ]
+}

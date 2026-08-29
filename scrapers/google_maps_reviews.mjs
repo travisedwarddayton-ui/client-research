@@ -3,10 +3,14 @@ import fs from 'fs';
 const log = (...a) => console.log(new Date().toISOString().slice(11,19), ...a);
 
 const SEARCH = process.env.SEARCH || 'Turó Park Dental & Medical Center Barcelona';
-const URL = `https://www.google.com/maps/search/${encodeURIComponent(SEARCH)}?hl=en&gl=us`;
+// MAPS_URL navigates straight to a known place listing (skips search→first-result,
+// which drifts to neighboring businesses for generic names). Verify landing after.
+const DIRECT = process.env.MAPS_URL || '';
+const URL = DIRECT || `https://www.google.com/maps/search/${encodeURIComponent(SEARCH)}?hl=en&gl=us`;
 const SCROLLS = parseInt(process.env.SCROLLS || '60', 10);
 const OUT = process.env.OUT || '/mnt/projects/dev/turopark-reviews/reviews.json';
-const userDataDir = '/mnt/projects/dev/turopark-reviews/profile';
+// per-process profile so parallel scrapes don't collide on a single locked profile dir
+const userDataDir = process.env.PROFILE_DIR || `/tmp/gmaps-profile-${process.pid}`;
 
 const ctx = await chromium.launchPersistentContext(userDataDir, {
   headless: false,

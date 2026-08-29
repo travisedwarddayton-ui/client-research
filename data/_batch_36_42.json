@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "ferrari-of-atlanta",
+    "name": "Ferrari of Atlanta",
+    "brands": "Ferrari",
+    "city": "Roswell",
+    "state": "GA",
+    "maps_query": "Ferrari of Atlanta, 11875 Alpharetta Hwy, Roswell, GA 30076",
+    "status": "ok",
+    "resolved": "Ferrari of Atlanta",
+    "total": 263,
+    "neg": 8,
+    "dist": {
+      "1": 9,
+      "2": 2,
+      "3": 1,
+      "4": 16,
+      "5": 235
+    }
+  },
+  {
+    "slug": "lamborghini-charlotte",
+    "name": "Lamborghini Charlotte",
+    "brands": "Lamborghini",
+    "city": "Charlotte",
+    "state": "NC",
+    "maps_query": "Lamborghini Charlotte, 6500 East Independence Blvd, Charlotte, NC 28212",
+    "status": "ok",
+    "resolved": "Lamborghini Charlotte",
+    "total": 260,
+    "neg": 16,
+    "dist": {
+      "1": 14,
+      "2": 4,
+      "3": 3,
+      "4": 9,
+      "5": 230
+    }
+  },
+  {
+    "slug": "maserati-of-raleigh",
+    "name": "Maserati of Raleigh",
+    "brands": "Maserati",
+    "city": "Raleigh",
+    "state": "NC",
+    "maps_query": "Maserati of Raleigh, 5601 Capital Blvd, Raleigh, NC 27616",
+    "status": "ok",
+    "resolved": "Maserati of Raleigh",
+    "total": 351,
+    "neg": 45,
+    "dist": {
+      "1": 34,
+      "2": 14,
+      "3": 16,
+      "4": 37,
+      "5": 250
+    }
+  },
+  {
+    "slug": "lamborghini-nashville",
+    "name": "Lamborghini Nashville",
+    "brands": "Lamborghini",
+    "city": "Brentwood",
+    "state": "TN",
+    "maps_query": "Lamborghini Nashville, 1006 Flagpole Ct, Brentwood, TN 37027",
+    "status": "ok",
+    "resolved": "Lamborghini Nashville",
+    "total": 68,
+    "neg": 2,
+    "dist": {
+      "1": 1,
+      "3": 1,
+      "5": 66
+    }
+  },
+  {
+    "slug": "ferrari-of-washington",
+    "name": "Ferrari of Washington",
+    "brands": "Ferrari",
+    "city": "Sterling",
+    "state": "VA",
+    "maps_query": "Ferrari of Washington, 45235 Towlern Place, Sterling, VA 20166",
+    "status": "ok",
+    "resolved": "Ferrari of Washington",
+    "total": 226,
+    "neg": 26,
+    "dist": {
+      "1": 26,
+      "2": 3,
+      "3": 2,
+      "4": 8,
+      "5": 187
+    }
+  },
+  {
+    "slug": "ferrari-of-palm-beach",
+    "name": "Ferrari of Palm Beach",
+    "brands": "Ferrari/Maserati",
+    "city": "West Palm Beach",
+    "state": "FL",
+    "maps_query": "Ferrari of Palm Beach, 3974 Okeechobee Blvd, West Palm Beach, FL 33409",
+    "status": "ok",
+    "resolved": "Ferrari of Palm Beach",
+    "total": 352,
+    "neg": 18,
+    "dist": {
+      "1": 17,
+      "2": 1,
+      "3": 8,
+      "4": 12,
+      "5": 314
+    }
+  }
+]

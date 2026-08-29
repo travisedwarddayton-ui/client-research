@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "miller-motorcars",
+    "name": "Miller Motorcars",
+    "brands": "Ferrari/Aston/Bentley/Maserati/McLaren/Rolls/Bugatti/Pagani",
+    "city": "Greenwich",
+    "state": "CT",
+    "maps_query": "Miller Motorcars, 342 West Putnam Avenue, Greenwich, CT 06830",
+    "status": "ok",
+    "resolved": "Miller Motorcars",
+    "total": 290,
+    "neg": 26,
+    "dist": {
+      "1": 27,
+      "2": 1,
+      "3": 2,
+      "4": 8,
+      "5": 252
+    }
+  },
+  {
+    "slug": "aston-martin-long-island",
+    "name": "Aston Martin Long Island",
+    "brands": "Aston Martin/McLaren",
+    "city": "Roslyn",
+    "state": "NY",
+    "maps_query": "Aston Martin Long Island, 1047 Northern Boulevard, Roslyn, NY 11576",
+    "status": "ok",
+    "resolved": "Aston Martin Long Island",
+    "total": 25,
+    "neg": 4,
+    "dist": {
+      "1": 4,
+      "4": 1,
+      "5": 20
+    }
+  },
+  {
+    "slug": "maserati-of-long-island",
+    "name": "Maserati of Long Island",
+    "brands": "Maserati",
+    "city": "Plainview",
+    "state": "NY",
+    "maps_query": "Maserati of Long Island, 65 South Service Road, Plainview, NY 11803",
+    "status": "ok",
+    "resolved": "Ferrari of Long Island",
+    "total": 351,
+    "neg": 35,
+    "dist": {
+      "1": 33,
+      "2": 6,
+      "3": 8,
+      "4": 16,
+      "5": 288
+    }
+  },
+  {
+    "slug": "continental-autosports-ferrari",
+    "name": "Continental AutoSports Ferrari",
+    "brands": "Ferrari",
+    "city": "Hinsdale",
+    "state": "IL",
+    "maps_query": "Continental AutoSports Ferrari, 420 E Ogden Avenue, Hinsdale, IL 60521",
+    "status": "ok",
+    "resolved": "Continental AutoSports Ferrari",
+    "total": 215,
+    "neg": 15,
+    "dist": {
+      "1": 18,
+      "2": 3,
+      "3": 3,
+      "4": 8,
+      "5": 183
+    }
+  },
+  {
+    "slug": "lamborghini-chicago",
+    "name": "Lamborghini Chicago",
+    "brands": "Lamborghini",
+    "city": "Chicago",
+    "state": "IL",
+    "maps_query": "Lamborghini Chicago, 834 N. Rush St., Chicago, IL 60611",
+    "status": "ok",
+    "resolved": "Lamborghini Gold Coast",
+    "total": 157,
+    "neg": 13,
+    "dist": {
+      "1": 12,
+      "2": 5,
+      "3": 1,
+      "4": 11,
+      "5": 128
+    }
+  },
+  {
+    "slug": "the-porsche-exchange",
+    "name": "The Porsche Exchange",
+    "brands": "Porsche",
+    "city": "Highland Park",
+    "state": "IL",
+    "maps_query": "The Porsche Exchange, 2300 Skokie Valley Rd, Highland Park, IL 60035",
+    "status": "ok",
+    "resolved": "Porsche Exchange",
+    "total": 447,
+    "neg": 58,
+    "dist": {
+      "1": 41,
+      "2": 8,
+      "3": 13,
+      "4": 25,
+      "5": 360
+    }
+  }
+]

@@ -1,0 +1,718 @@
+{
+  "source": "google_maps",
+  "query": "Aston Martin Newport Beach, 7776 E Coast Hwy, Newport Coast, CA 92657",
+  "url": "https://www.google.com/maps/place/Aston+Martin+Newport+Beach/@33.5713496,-117.8350458,17z/data=!4m8!3m7!1s0x80dcdfd569a99bbf:0x160f10e19e7be9a5!8m2!3d33.5713496!4d-117.8350458!9m1!1b1!16s%2Fg%2F1td1k91n?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "scrapedAt": "2026-06-18T09:18:05.600Z",
+  "overall": null,
+  "totalExtracted": 118,
+  "reviews": [
+    {
+      "author": "Digital Khabib",
+      "rating": 1,
+      "date": "Edited a week ago",
+      "text": "Subject: British Bespoke, Digital Bust\n\nIn Gaydon, the engineering ethos is “Power, Beauty, and Soul.”\n\nThe Valkyrie’s Cosworth V12 revs to 11,100 rpm, its multi‑material carbon fiber tub offers supercar rigidity, and the electric motor fills torque gaps in milliseconds to create an otherworldly, seamless thrust.\n\nYet the digital gateway for Aston Martin Newport Beach—a globally top‑tier, oceanfront boutique dealership—operates with the unresponsiveness of a 2005 navigation unit.\n\nLive Systems Telemetry – Chrome UX Report (28‑day aggregate, Jun 2026)\n\nMetric\t75th Percentile\tStandard Ceiling\tStatus\nFirst Contentful Paint (FCP)\t2.7 s\t1.8 s\tNeeds Improvement (+50%)\n\nLargest Contentful Paint (LCP)\t11.5 s\t2.5 s\tPoor (+360%)\nSpeed Index\t8.9 s\t3.4 s\tPoor (+162%)\n\nTotal Blocking Time (TBT)\t580 ms\t200 ms\tPoor (+190%)\nTime to First Byte (TTFB)\t1.5 s\t0.8 s\tPoor (+87.5%)\n\nEmulated device: Moto G Power\tNetwork: Slow 4G throttling\tTool: Lighthouse 13.3.0 via Headless Chromium\n\nThe Arithmetic of Failure\n\nA mobile prospect exploring your DBX707 or V12 Vanquish sits through an 11.5‑second visual freeze before the largest content appears. During that time, the main thread is locked for 580ms—any “Check Availability” or “Build Your Own” button is unresponsive for nearly three times the 200ms standard.\n\nThe Aston Martin Contradiction\nThe Valkyrie’s hybrid powertrain shuffles energy in under 30ms to keep the car planted. Aston’s own engineers obsess over milliradians of camber angle and tenths of a Newton‑meter for throttle response.\n\nYet this dealer’s digital gateway cannot reliably deliver a server response in under 1.5 seconds—a TTFB target that basic CDN infrastructure solved a decade ago.\n\nEven your in‑car infotainment, sourced from Mercedes, has been publicly criticized for being “laggy, with fiddly menus” and “slower to respond than physical controls”. It seems digital unresponsiveness has become a brand signature.\n\nThe Governance Failure – “Power, Beauty, and … a Broken Website?”\n\nThis dealer is part of US Auto Trust and was just named “2024 Dealer of the Year in the Americas” by Aston Martin itself—the fifth Wings Award in seven years.\n\nThat “unparalleled luxury experience” explicitly includes your digital perimeter, and it is failing.\n\nWhy the neglect?\n\nBecause Aston Martin, like other allocation‑constrained marques, believes demand is so inelastic that prospects will tolerate an 11.5‑second LCP. That is true—until it isn’t.\n\nThe research is unequivocal:\n\nGoogle’s “Milliseconds Make Millions” study found that for the luxury vertical, a mere 0.1‑second site speed improvement increases “Add to Basket” progression by 40.1% and “Contact Us” by 20.6%.\n\nMeanwhile, the Japanese mass‑market retailer Rakuten 24 ran an A/B test on Core Web Vitals and achieved +53.37% revenue per visitor and +33.13% conversion rate.\n\nIf a supermarket website can capture that ROI while you can’t fix your hero images, the issue isn’t technical debt—it’s a willful governance choice.\n\nAston Martin: You want me to pay MSRP – or more – for a car that your own website hides from 136,000 potential buyers every single day?\n\nYou're asking me to subsidize your digital negligence. That's not a deal. That's a rescue mission.\"\n\nStructural Remediation Required"
+    },
+    {
+      "author": "Sean Vee",
+      "rating": 1,
+      "date": "4 months ago",
+      "text": "If you’re looking for a dealership that stands behind the Aston Martin brand, keep driving. This service department is a textbook example of \"bad faith\" and corporate hypocrisy.\n\nI brought my 2023 Vantage in for a CRITICAL RED BATTERY WARNING—a pre-existing safety failure that was documented before any modifications were even touched. Their response? They refused to work on the car because of \"modifications.\"\n\nHere is the kicker: This car was sold as a CERTIFIED PRE-OWNED (CPO) vehicle with aftermarket Renntech headers already on it. > Think about that. Aston Martin will happily \"certify\" and collect a premium on a car with high-end aftermarket hardware when it’s time to make a sale, but the moment that same car needs a warranty repair for an unrelated electrical short or a charging system failure, they hide behind the \"modified\" excuse. It is the height of intellectual dishonesty.\n\nYou cannot pick and choose when a modification \"voids\" a warranty just to dodge a repair bill—especially when the brand itself certified the car in that exact state! Under the Magnuson-Moss Act, they are legally required to prove a modification caused the failure. They didn't even try; they just saw an excuse to get out of work and took it.\n\nThey are happy to take your money, but they won't take accountability. If you have a car with so much as a different set of floor mats, they’ll probably try to blame your alternator failure on them. Absolute cowards. I’ll be taking this directly to Aston Martin Corporate and my legal team. DO NOT TRUST THIS SERVICE DEPARTMENT."
+    },
+    {
+      "author": "vintagehomebuyers ofoc",
+      "rating": 1,
+      "date": "11 months ago",
+      "text": "I inquired on the pre owned Aston martin vantage, went to the show room sunday morning they sales person sounded annoyed that I was there, was trying to trade my tesla in he did not even ask for my pay off so he had to redo the buyers agreement with my negative equity, then I filled out credit application. They promised me to call me back update I heard nothing, I called store they told me they could not get me financing through chase and thats the only bank they want to try, they told me I had to pay cash or get financing myself, they clearly dont care about customers, ended up purchasing another car. Galpin aston martin is better."
+    },
+    {
+      "author": "Bernard-François Taylor",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "I came into the dealer on previous occasions shopping for a new Aston as I wanted to give the brand a second chance. I previously purchased a Rapide from another dealer and it was lemon lawed at 1,100 miles and that left a bad taste in my mouth. Although my friend had a terrible experience, overall mine had been decent.\n\nWell that oddly changed. I received an email 7/1 at 3:23 p.m. to drive the new DBX 707. I immediately clicked the link and RSVP’d. I received a follow up email that my spot was confirmed. 7/3 at 3:42, I receive an email saying all slots were full. I find that funny considering each day and time was available at the time I booked. Today 7/8, I receive another email to sign up for the drive. I clicked the link again and all Sunday slots were still available. I find that odd as those are the slots I picked for myself, and they are available.\n\nI realize my reservation being canceled had nothing to do with available slots. I feel had my skin been a different color and I was throwing money around, I would have received the slot to drive the DBX 707. Unfortunately I’m used to prejudice when shopping and purchasing high line vehicles.\n\nWhen the SUV originally came out, I expressed interest in it and mentioned I was willing to wait for a high-performance version even though one hadn’t been announced at the time. Now that time has arrived, I’m being pushed off by the dealer. No sweat, it’s clear my business isn’t wanted and my relationship with the dealer and Aston Martin as a company is tarnished."
+    },
+    {
+      "author": "Edward Park",
+      "rating": 1,
+      "date": "10 years ago",
+      "text": "I bought a brand new 2015 Aston Martin V12 Vantage S from them.  The car had the notorious fuel lid door sticking and had to go back to the dealer several times for this.  Presented this to corporate AM and they are unwilling to take any responsibility."
+    },
+    {
+      "author": "Hedley Conway",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "They sold me a car that looked new and freshly painted but then when I drove away I realised the roof leaked and it must have been sitting there for ages with no work done to it. Disappointing really considering the money I paid."
+    },
+    {
+      "author": "Steph C",
+      "rating": 1,
+      "date": "4 months ago",
+      "text": "Terrible service department, rude and not helpful at all"
+    },
+    {
+      "author": "Sagar Poudyal",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "These people doesn't care about customers, they just focus on money."
+    },
+    {
+      "author": "strangelogic4",
+      "rating": 1,
+      "date": "6 years ago",
+      "text": "I'm sorry to hear about your poor experience. We're normally known for our white-glove service, and we regret that we missed the mark. My name is Jeff West, General Manager of Aston Martin Newport Beach. If you'd like to discuss further, please contact me directly at jwest@astonmartinnewportbeach.com."
+    },
+    {
+      "author": "Marsh Campbell",
+      "rating": 2,
+      "date": "12 years ago",
+      "text": "we bought a 2009 Aston Martin Vantage with about 11,000 miles on it.  About 1200 miles later the clutch went out - a $5000 repair.  The car was stated to have had a through inspection by the dealer in Newport Beach.  One has to question their work!  Would not go back to them."
+    },
+    {
+      "author": "Chris",
+      "rating": 4,
+      "date": "2 months ago",
+      "text": "After showing multiple estates in Pelican Hill and Newport Coast, I brought my client here to cap off what was already a remarkable afternoon. Aston Martin Newport Beach is in a class of its own — the vehicles are breathtaking and the showroom atmosphere is appropriately refined. The DB12 in particular stopped my client cold. This is the kind of dealership where real estate and automotive luxury intersect naturally; the clientele overlap is significant. Staff was gracious and clearly accustomed to a discerning audience. An exceptional OC destination."
+    },
+    {
+      "author": "Gary Gist",
+      "rating": 5,
+      "date": "a week ago",
+      "text": "Tim was very knowledgeable about the car’s options during the specification process. He used his extensive contacts in Aston Martin to get a lot of clarifications early in the process and to get them to do what they had not done!  He listened to my ideas, proposed others and help create a beautiful car. He had an in depth knowledge of what was available in Aston Martin’s paint colors resulting in a lot more options for me. He was instrumental in pushing Aston to “extend their capabilities “ to achieve what he and I had imagined. He kept me informed as to the car’s progress during the build phase. At delivery he provided in depth training on the car’s operation spending a lot of time with me. His enthusiasm for the process made it a lot of fun for me."
+    },
+    {
+      "author": "Chuck Calderaro",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Clayton is exceptional - he provided the best experience I ever had purchasing a car. He is courteous, knowledgeable, attentive, trustworthy, patient. Day #1 we arrived just to test drive a Vantage Roadster - I did not have an appointment and had no intention of buying. I researched the Vantage and its competitors - it was time for me to actually start driving them. After spending some time with Clayton and the car, he invited Christine and I to take it for a drive. We returned on Day #2 for more of the same, on Day #3 we made the purchase. There was really no negotiation, it was more of a 3-day exploration of an amazing car and historical brand. Our conversation, including phone calls and text messages, over 3 consecutive days built trust and confidence. I was still a little nervous. The financial transparency and candor of Clayton and the entire Newport Beach dealership put me at ease and helped me get comfortable with the most expensive car purchase I have ever made. The aftermarket protective coatings were excellent recommendations. I also appreciated the delivery ceremony and the dealership’s effort to make for such a memorable experience. I am very excited and proud to be part of the Aston Martin Family."
+    },
+    {
+      "author": "Dylan Beckman",
+      "rating": 5,
+      "date": "9 months ago",
+      "text": "I had a spectacular experience buying a Vantage from Aston Martin Newport Beach today. I was helped from my initial inquiry through my purchase by Tim, who was the kindest and most helpful sales manager I’ve ever met across any retail experience.\n\nHe was very communicative via phone and email, and we had the purchase details ironed out ahead of my visit so I was able to come in, check out all the cars in the showroom (and WOW did they have an awesome inventory! I got to see a Valour!) and learn about the brand, then test drive the car I was interested in. They even let me put my golf clubs in the back to see if they fit before buying the car, which was awesome.\n\nIt took less than 15 minutes after the test drive to have the purchase finalized and every document signed - if you’ve bought a car anywhere else, surely you’ve spent hours in some scary back office with a finance manager. Instead of that, Tim told me exactly what I needed, how the included Timeless CPO warranty worked, and didn’t oversell me at all - all right next to the awesome showroom cars.\n\nThis was the kind of day that made me want to establish a lifetime relationship with Aston Martin! Thanks so much to the whole team at AM Newport Beach, and especially to Tim!"
+    },
+    {
+      "author": "Alex Tse",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Purchased my second car from AM Newport Beach this time around had Tim Shelton help me & the experience was nothing short of amazing! I had been looking for a very specific car chatting with Tim off & on for a few years he was always extremely gracious with his time to answer my questions. When it came down to handling the purchase Tim went above and beyond to make the buying experience even better than last time around. If you are in the market for an Aston Martin I would highly recommend reaching out to Tim you won't be disappointed - Cheers!"
+    },
+    {
+      "author": "Viper Man",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Clayton is a consummate sales professional. He listens before he speaks. His product knowledge is excellent. I cannot think of a better sales experience, and that includes past purchases of other high-end vehicles, including Ferrari, Lamborghini and Maserati. He was always available to answer any questions I had, including pre-and post-purchase. Even through a few post-purchase rough bumps, he was there to make sure that all would be right with my purchase, and to make sure I was kept in the loop and totally satisfied."
+    },
+    {
+      "author": "Ray W",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Clayton is knowledgeable, professional and very likable, and he was always highly responsive (even while he was traveling out of the country). He helped make the car delivery experience a fun and memorable time for me and my sons who accompanied me to the Newport Beach dealership. I highly recommend Clayton for your Aston Martin needs."
+    },
+    {
+      "author": "Purchases Officeandco",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Working with Tim Shelton at Aston Martin Newport Beach was exceptional from start to finish.\n\nBuying a high-end vehicle across the country, sight unseen, is a leap of trust. Tim earned that trust immediately. He answered every call, every question, and handled every detail with transparency and fairness. His communication was consistent, his approach was reasonable, and he navigated the inevitable bumps in the process with class, composure, and even humor.\n\nIn 35 years of buying cars, this was the most professional and enjoyable sales experience I’ve ever had.\n\nIf you value integrity, responsiveness, and a genuinely first-class experience, Tim Shelton sets the standard."
+    },
+    {
+      "author": "Humad Ahmed",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Tim provides exemplary service in every manner. He understands your needs and wants, doesn’t ever try to be a “pushy” salesman. He is always reachable to address questions / concerns. I had a DB11 before and had service issues with it. It could’ve put me off the brand, but the only reason I came back was because of Tim. In an age of automation and quick service, when you’re buying a super car it’s good to have someone that can still be personable. I see plenty of poor service these days, even from premium/luxury brands, so he is a real asset to Aston Martin. Lastly, Tim does all of this with a smile."
+    },
+    {
+      "author": "Russell Archambault",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Well, I would say it was the best vehicle purchase experience I have ever had, and mostly it was due to Tim's attention to detail and responsiveness. He moved the process along quickly by answering my questions promptly and providing all the information requested, if it was available through the dealership. The in-person experience at the dealership was exceptional and only wish I was becoming a member of the AM Newport Beach community, but I live on the other side of the country.  When its time to purchase another Aston, Tim will be the first one I'll call."
+    },
+    {
+      "author": "Pat Edsell",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Clayton did a fantastic job of guiding me through my Aston Martin buying experience.  He was always available to answer my questions even on his days off. He more than exceeded my expectations for service which were very high considering I was buying one of the premier automobiles in the world."
+    },
+    {
+      "author": "Karen Hall",
+      "rating": 5,
+      "date": "6 months ago",
+      "text": "Mark Ciesla is not only very professional but a pleasure to work with.  I have complete confidence in his ability to take great care of my \"all time favorite car\"!  Quality service for Quality automobile."
+    },
+    {
+      "author": "Randall Moser",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Seamless transaction and the dealership/Tim did everything they said they would do. Even though I am not the typical “Aston” type, I was always treated with respect. Can’t say enough good things about this business. I love the brand and AM Newport Beach is truly a first class dealership. They will forever be my first call when it comes to Aston Martins."
+    },
+    {
+      "author": "Walter Oliver",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Very knowledgeable about the process of selling me a car living in another state.  It was a one stop shopping experience where the sales person handled the total transaction, not needed an others sales or staff members like financial executive. I was very impressed with the degree of service and desire to make me totally satisfied with the whole buying experience."
+    },
+    {
+      "author": "K.A. Gill",
+      "rating": 5,
+      "date": "Edited 6 months ago",
+      "text": "Aston Martin IS synonymous with the 007 franchise…\n\n…So our movie starts with an innocent lunch at the landmark Javier’s Crystal Cove Newport Beach, CA.\n\nAfter a few margaritas shaken not stirred, our son says, \"Let’s walk over to the Aston Martin Dealership to see some Beauties on the lot!\"\n\nThey say “Diamonds Are Forever”, but...\nThe DBX ‘Xenon Gray’ sat sparkling brighter with flecks of brilliant blue. This could be love at first sight, and we were ready to trade in our once swanky, satin ‘Frozen’ BMW for our first Super Car.\n\nSharply dressed 007 esq Mr. Clayton McEuen emerged from the showroom & introduced us in great detail to the Model. He was an absolute pro, knowledgeable, confident, and made us a deal we couldn’t refuse.\n\nThe negotiations were a win-win, straight forward, no pressure, & ethical. General Manager, Jeff West aka ‘M’, opened doors and 00Clayton warm heartedly welcomed us to the Aston Martin Family.\n\nWhen we picked our DBX the next day, it was a theatrical reveal complete with the iconic 007 soundtrack. Such an awesome touch. We came to learn sales is in Clayton’s genes, he knows marketing, promotion & customer retention. We will only buy our cars from him.\n\nThe customer service we’ve received from Clayton and everyone at the Aston Martin Team is exceptional.\n\nClayton remembered the smallest details and made us feel very special and valued. I’m sure ‘M’s guidance & mentorship had something to do with the exemplary experience.\n\nThe service department headed by Dane Brown or ‘Q’ who were introduced to and our personal consultant Kyle Tong ‘R’ made us very comfortable and attended to our every request.\n\nHaving driven top of the line Mercedes, BMW & Alfa Romeo’s++ for decades, this experience with Aston Martin has spoiled us, and we hope to remain a part of the family for many years…\n\nWe highly recommend you see Mr. Clayton McEuen-007 and his Team in Newport Beach, for all your luxury car needs.\n\nAston Martin craftsmanship is sublime and the bespoke detailing does not stop at their cars,  it begins with a philosophy of perfection…\n\n———-\nNovember 2025\nUpdate and Upgrade to a brand new DBX 707❣️\nClayton does it again…\nAnother EPIC experience at AM Newport Beach.\nAnother elevated experience 💯"
+    },
+    {
+      "author": "robert stewart",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Looking for exotic cars should be fun. I visited 5 new dealers and 2 used dealers in and around Newport over a 4-week period. I visited Aston Martin of Newport Beach just prior to & just after Christmas. I’ve been waiting to get back into the office to post my very positive experience.\n\nMy Aston Martin consultant Joey was a breath of fresh air in so many ways… No silly attempt of sales pressure, not overly glossy with fake personas, no odd or offhand comments designed to elicit a response. In fact, Joey made me feel as though I was speaking with a responsible, intelligent, and thoughtful adviser who had my best interest in mind. The cars they offer are exquisite and the people they have representing the company are of the highest caliber. I would recommend this dealer to anyone looking for an enjoyable, comfortable and exhilarating exotic car shopping experience. I would also highly recommend Joey as your advisor... He is top notch."
+    },
+    {
+      "author": "FJ Haydn",
+      "rating": 5,
+      "date": "Edited 8 months ago",
+      "text": "One Comment - Clayton is the best! Recently I purchased my 5th Aston and my 2nd Aston DB from this dealership and I am already negotiating another transaction, a DBX for my wife. Over the decades I have had several high end Aston Martin, MBZ, Porsche, BMW, Ferrari, Range Rover, cars. Sales experience and interaction was always very good, but Clayton beats them all! How? He is engaging and never drops the proverbial ball. He makes any transaction a memorable one. Most importantly, he always goes the extra mile, he is awesome!"
+    },
+    {
+      "author": "Fred Forlano",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "I made my first Aston Martin purchase from almost 1,000 miles away from Aston Martin Newport Beach, and I couldn't have had a better experience!\n\nMatthew Parsons, Brand Manager, was wonderful to work with, ensuring I was well informed and educated on my 2014 Aston Martin Vanquish before I arrived for pick up.  The car itself was better than described, and was immaculate.  I was made to feel welcome and part of the family, even though I live in Washington State.\n\nEven though their showroom facility is currently under construction, the facility was still clean and welcoming, as was Jeff West, General Manager, and Tim Shelton, Brand Specialist.  What was expected to be about an hour turnaround time turned into about 3 hours of us all just sharing factoids and stories about Aston Martin and several upcoming events.  Making my purchase at Aston Martin Newport Beach was as pleasant as it gets!\n\nI would not hesitate reaching out to these folks to discuss any questions you may have about purchasing your first (or next) Aston Martin.  I'm certainly glad I did!\n\nFred Forlano\n2014 Aston Martin Vanquish"
+    },
+    {
+      "author": "Matt Cave",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Matt and Clayton were easy to work with, honest and generally made my buying experience fun! I really appreciated the no BS sales approach."
+    },
+    {
+      "author": "Jennifer Elliott",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "Purchasing my Aston Martin Vantage with Clayton McEuen was the best car buying experience I have ever had. Clayton answered all of my questions and gave me the right amount of care without being pushy. He truly wanted to educate me about my new car instead of making a sale. I visited a Porsche dealership to compare options and I came back to Aston Martin for the beautiful car and the impeccable service. I look forward to working with Clayton again when I upgrade to my custom built model."
+    },
+    {
+      "author": "Matt Burgener",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "Highly recommend Aston Martin Newport Beach and Tim Shelton.  I had a great experience ordering a car through them.  I reached out to several dealers and Tim called me back immediately while the others didn't return my call.  Everything went perfectly.  No surprise Aston Martin Newport Beach is rated as the top Aston Martin dealer!"
+    },
+    {
+      "author": "Jillian Jones",
+      "rating": 5,
+      "date": "11 months ago",
+      "text": "Greatest car buying experience of my life. Matt had everything ready when I got there. He went over and above to make the purchase of my dream car absolutely perfect. Will be buying every car from him from here on out."
+    },
+    {
+      "author": "Rob Markus",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "“Great. Tim is very knowledgeable about the brand and specific autos and anything he did not know he would find out and get back to me. He is a great brand ambassador. This is my 3rd AM. 2 DB11 Volantes, and now a DB12 Volante. They are amazing."
+    },
+    {
+      "author": "Nick Karagozian",
+      "rating": 5,
+      "date": "11 months ago",
+      "text": "My experience with the Aston Martin service center has always been excellent. I have a DB11 and a Vanquish and have been a customer for five years. I had a bad experience years ago using an independent mechanic who claimed he worked on Aston's. Like the old saying goes you get what you pay for. I never feel nervous when I have to drop one of my cars off for service. It is comforting to know that all their mechanics are factory trained and only work on Aston's. I would like to give a special thanks to Mark Ciesla whose customer service has been outstanding! Mark makes everything easy. When I drop my cars off I know they are in good hands and will be take care of. He is warm, professional, and has great communication skills. I highly recommend Aston Martin Newport to anyone with an Aston."
+    },
+    {
+      "author": "David Lattizori",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "I visited Aston Martin at Newport Beach not planning to buy a new car, but I ended up doing just that! From the very beginning my amazing sales associates, Clayton, said my job is to make this easy and happy, and that's exactly what he did from beginning to end. This is one of those very few dealerships that honor their word. Highly recommend!"
+    },
+    {
+      "author": "Tim Symons",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Outstanding service and support. I visited Newport Beach several times before buying my first Aston Martin Vantage from them. They were always very helpful, professional and courteous. Their inventory amazing, there were two Zagatos on the floor when I visited, and every colour of Vantage lined up outside. I 100% recommend that you visit Newport Beach for your Aston Martin. Tim Shelton was our Brand Specialist and we experienced the ultimate white-glove Aston Martin service, he has been very responsive and did everything possible to ensure my car was perfect when I took delivery in Canada."
+    },
+    {
+      "author": "Yasin Al-Sayyad",
+      "rating": 5,
+      "date": "Edited 3 years ago",
+      "text": "Aston Martin Newport Beach Is unlike any other car buying experience. The whole process is refreshing. You can't even call this a dealership because it is so anti-dealership. No finance office. No pressuring salesmen. Definitely a nice surprise, considering I had just bought a vehicle at Fletcher Jones Mercedes, which I also consider a cut above, but is very dealership-esque. Nevertheless I left in a new DBX after a careful hand detail and wash. Just like their cars, where every detail is carefully executed, the car buying process has been revised to an enjoyable one, and I hope more people get to enjoy this experience. I'm certain they are all great, but Tim helped me out, and it was easy dealing everything through him.\n\nUPDATE: I liked it so much at Aston Martin Newport Beach that I put in a custom order for something special to come in a few months. Tim Shelton and Jeff West continue to be a great representation of the brand.\n\nUPDATE 2: Ok, so the last delivery I got on my custom DBS went so well, that when they offered me a chance to be one of the few to own a V12 Vantage Roadster, I couldn't pass it up. Yes my friends make fun of me for financially supporting Aston Martin. But the acquisition process and auto repair service they provide is excellent."
+    },
+    {
+      "author": "brent buchsbaum",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Aston Martin Newport Beach did a great job of keeping me informed of my order and making the delivery smooth.  Also very good at returning calls and inquiries."
+    },
+    {
+      "author": "Bill Coates",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Wow! I can't say enough about the GREAT experience my Wife and I had with Clayton at Aston Martin Newport Beach. Talk about passion for & knowledge of your product!  Clayton had all the answers to my questions and made the acquiring experience the best I have ever had at any dealer, ever! We worked together to get the deal structured exactly the way we wanted.  I can't say enough about the new Vantage!  This is my second Aston Martin Vantage Roadster.  This car is a beast for it's purpose, road racing! The power, agility, exhaust sound and beauty isn't matched anywhere in the car world! Do everything you can to get one!"
+    },
+    {
+      "author": "Steven Melgar",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "I had an outstanding experience at the Aston Martin Service Center, thanks to Mark. He provided a clear and adaptive response to every concern I had, making sure everything was addressed thoroughly. From the moment I arrived, Mark was incredibly welcoming and made me feel right at home.\n\nI’ve been to several service centers across Southern California, and none compare to this one. The attention to detail, professionalism, and genuine care for the customer were exceptional. My expectations were not just met—they were exceeded.\n\nTo top it all off, I even left with a nice goodie bag, which is something you definitely don’t get at most service centers. It’s little touches like that that show they truly value their clients. Hands down the best service experience I’ve had. Highly recommend!"
+    },
+    {
+      "author": "Vaughan Harry",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "The best car buying experience I have ever had. I reached out to Tim Shelton well over 6 months ago, as I was contemplating my first Aston Martin purchase. He checked back in with periodically over the course of the 6 months, but was not pushy and always incredibly informative.\n\nI went to the dealership in December 2024 and met with both Tim Shelton and Matthew Salvatore. The selection process, test drives and support they gave to me was exceptional. They cared about my needs and they were not just there to “sell” me any car.\n\nFrom start to finish just a wonderful experience with great, knowledgeable and caring people.\n\nThanks Tim and Matthew!"
+    },
+    {
+      "author": "Paolo Carrillo",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Aston Martin Newport is truly the best. Dana, the Client Relations Manager is fabulous. It was so refreshing to talk to someone so young that knows so much about cars. Our group drove off thinking we had felt like we have known Dana forever. My son and I felt very important at the golf tournament that Aston was a sponsor of. The purple 707 was off the charts cool. Granted we own a 6 year old Aston Martin and we just located from London, but definitely going to make a trip into the Orange County, Newport dealership. I was told to ask for Mr. West. Great people, sexy brand and wonderful experience today I must say. Huge thanks Dana for the tour, education and the kings treatment. What a delight Strawberry Farms was as well. The views spectacular."
+    },
+    {
+      "author": "Rick DiLella",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Met with Tim Shelton and told him the car I was looking for.  He told me they had the car which they received on a trade in.  He said it was at their service center for inspection and full service prior to sale.  He had the service department complete all the tasks and had the car within a day.  He emailed me all the specs and pictures.  The car was perfect.  I made arrangements to purchase the car and drove up the next day.  Tim was extremely knowledgeable he went over the car in every detail.  Answered all my questions with hesitation.\nWhile we were going over all the paperwork he had the car brought in the showroom and put under wraps.  When we completed all the details he brought me over to the car turned on James Bond music and removed the wraps.  What a way to buy a car.  I've purchased a lot of high end cars in my time but the service and experience that Tim provided was over the top."
+    },
+    {
+      "author": "Naser Al Suwaidi",
+      "rating": 5,
+      "date": "9 months ago",
+      "text": "Matthew was incredibly accommodating and respectful throughout the entire process. He went above and beyond to assist with an international sale, making everything smooth and stress-free. Highly recommend working with him!"
+    },
+    {
+      "author": "CHRIS JACOBS",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "We thank you for the journey from THE “ASTON MARTIN” we have great defiance in racing as we just picked up the new db4 and ir12"
+    },
+    {
+      "author": "Samuel Zhou",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "I am very happy that I purchased my first Aston Martin from Tim at Aston Martin Newport Beach. That was 100% the most memorable car purchase/delivery experience that I have ever had. More to come!"
+    },
+    {
+      "author": "Mike Rosborough",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Mark is a great addition to the Aston Martin Newport Beach Service and Performance Center team!  I recently purchased a pre owned DB 11 that needed a few things sorting out as well as adding Apple Car Play and Mark did a very thorough job making sure everything was done to my satisfaction and that I was kept informed throughout the process.  I highly recommend Mark as a service advisor."
+    },
+    {
+      "author": "Brittany Janae (Brittanyjanae_)",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "Wow phenomenal service. I came here to meet my friend and I was greeted by an associate very quickly, they offered me coffee and I got to stroll around and look at the most gorgeous cars on there a lot. I cannot wait to be back one day to purchase one of these babies."
+    },
+    {
+      "author": "Leslie Harper",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Exceptional customer service experience!  I was a walk-in with no appointment inquiring on my son's behalf about the Aston Martin.  Tim Shelton was courteous, kind, welcoming and most notably, knowledgeable about the inventory specifics of this dealership.  He really knew how to highlight the reasons why Aston Martin is a remarkable performance vehicle!  We were dazzled by the new Vantage V12!  Thank you!"
+    },
+    {
+      "author": "jwondds",
+      "rating": 5,
+      "date": "Edited 4 years ago",
+      "text": "Matthew Parsons, the sales manager made my purchase really easy and fun.\nThere were two other members on the sales team who were also very pleasant and helped with my acquisition.\nTheir location is a destination overlooking the Pacific Ocean with nice high end restaurants, inside an upscale shopping center.\nCertified cars on the lot were in pristine condition with many selections.\nNicely decorated showroom with welcoming ambience.\nThis is my second time doing business with Aston Martin Newport Beach and I highly recommend it."
+    },
+    {
+      "author": "Thorsten Pfeffer",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Matthew Parsons made the new car purchase a breeze.  From organizing the pick up of my car to the delivery of the new Aston, he has been very easy to work with and I would recommend anyone looking for a great deal to check them out.  I purchased this car online and had it shipped all the way to Florida with no issues at all :-)"
+    },
+    {
+      "author": "Fady Frederic",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Tim is the best!!! Always makes an already classy Aston Martin experience even more classy!!!"
+    },
+    {
+      "author": "Gregg Feinerman",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "As a long time BMW M3/M4 owner (7 of them), I decided to make a change.  I researched other automobiles and decided to purchase an Aston Martin.  My friend had several Aston Martins over the years, and he is very happy with the brand.\n\nThe dealership has new management team, which is undoubtedly a huge improvement (older Yelp reviews indicate a much less hospitable environment).  Now the team is run by general manager, Jeff West, and they are customer service oriented. When you walk into the dealership you are greeted by friendly faces and treated as a VIP.\n\nThe 2019 Vantage best suited my needs, so I asked to take it for a spin.  Tim Shelton took me for a test drive.  He was extremely knowledgable about all the Aston Martin models, and showed me the cool features.  Tim was helpful and never pushy. We tested a few Vantage 2019s and also some DB11s.\n\nI liked the Vantage because it was more nimble (in my opinion); however the DB11 may be more suitable as a touring vehicle.  The leather interior of the Vantage is unusually high quality, and smells amazing.  Once seated in the comfortable seats you really won't want to get out of the car.  I was surprised at the more roomy trunk space in the Vantage as compared to the other Aston Martin models.  Next, I started the engine and enjoyed the roar of the Vantage's twin Turbo V8.  We drove the Vantage around Newport Beach and I fell in love with the car.  It handles extremely well, and sounds amazing. My must have recommendations for the Vantage 2019 are the following:\n\n1. Quad exhaust (sounds amazing!)\n2. Premium Sound (must have)\n3. Comfort Collection\n4. Tech Collection\n\nAfter contemplating my vehicle options (which included another M4, Tesla and others), I realized that I really wanted an Aston Martin.  I dropped by on my lunch hour and spoke with Jeff West (the new General Manager). He was extremely personable and honest.  Without any haggling, Jeff gave me an awesome deal and I told him to get the paperwork together.  I returned after work and the deal was complete in less than 15 minutes.\n\nIt's important to note that Aston Martin is offering ridiculous low interest rates when you lease a Vantage, thus the monthly payment on the car is a lot less than expected for a car in that price range.\n\nIf you are considering a new luxury sports car, you should seriously consider visiting Aston Martin of Newport Beach."
+    },
+    {
+      "author": "Mariah Boulter",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Mark is an excellent service advisor. He is knowledgeable, prompt in responding to questions and always available. I would highly recommend him for any and all of your Aston Martin service needs"
+    },
+    {
+      "author": "Richard Strawson",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "I worked with Clayton at AM Newport Beach for the purchase of my Vantage, Clayton was  very helpful during the sales process and has been beyond. He is knowledgeable and friendly and always has time for me. I have already recommended him to a friend."
+    },
+    {
+      "author": "Ram & Sharada Gopalkrishnan",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "The purpose of this review is to give the highest possible rating to Tim Shelton and the rest of the team at Aston Martin Newport Beach.  Details follow; apologies in advance for the length of the review.\n\nEarlier this year I determined that the next car on my bucket list would be a V12 Aston Martin – with a bit of research I landed on either a V12 Virage or a later model DB9.  My search took almost 5 months and spanned coast to coast; I contacted 14 dealers (6 of whom were Aston Martin stores) and 2 private sellers.  I also invested quite a bit of money in commissioning PPIs on no fewer than 5 different cars.\n\nThe 2015 DB9 at AM Newport Beach was one of the first to get on my radar screen, but there were other cars that seemingly were better buys – either with lower miles, or with lower asking prices, or both.  But time and again I kept coming back to the car at AMNB as my first ranked choice.  There is a saying with collector cars that “you buy the seller more than the car” and so it was with Tim – throughout the process he was courteous, responsive, and transparent, but never “pushy”.  As an illustration, each of the PPIs turfed up one or more issues with each car – most of these were dismissed or minimized by the sellers, but Tim quickly acknowledged the issue with his car and had his service department fix it.\n\nIn the end I purchased the AMNB DB9 and just this week it was delivered (efficiently and flawlessly by a carrier selected by the dealer) to our home in Texas.   My hats off to Tim Shelton and Aston Martin Newport Beach.  When I’m in the market for another Aston Martin in the future, they will definitely be the dealership I turn to, as well as recommend to all my friends and colleagues."
+    },
+    {
+      "author": "Ethan Crabtree (efeno)",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Tim over at Aston Martin Newport Beach is the best! Always very welcoming, even if someone's just there to see the cars! He always has a smile on his face. He always offers a cold water, the opportunity to get hands on with display cars. Very respectful and respectable. Always a pleasure to stop by and chat!"
+    },
+    {
+      "author": "daniel penn",
+      "rating": 5,
+      "date": "Edited 7 years ago",
+      "text": "Aston Martin dealership's new ownership and management are incredibly attentive to customer satisfaction beyond what one would normally expect from such a dealership.  Matthew has taken care of any issue to my complete satisfaction, and beyond!.  His professionalism, follow through and caring is immensely appreciated.  New management has done an excellent job building a relationship and trust which ensures a long standing and repeat customer.  Thank you to the new owner and to the team."
+    },
+    {
+      "author": "Hosam Elsayyad",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Awesome dealership. I purchased an Aston Martin Rapide AMR all the way from NY without ever visiting them in person and I had a wonderful experience. I dealt briefly with Matt but Tim was the main person I was dealing with. Everyone is great but Tim is the absolute best. Very helpful and  understanding and answered all my questions especially knowing that it was my first time purchasing out of state. I highly recommend this dealership. The car shipped to me in a perfect condition. I highly recommend you to give this dealership a try and deff ask for Tim."
+    },
+    {
+      "author": "Ole Isaksen",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "This has been an absolute pleasure to get my Aston Martin Vantage from Aston Martin Newport Beach.\n\nFrom being welcomed in to their amazing store to the paperwork and process .. simple and easy. I feel like I got a new family. Amazing client experience and Tim Shelton was super to work with."
+    },
+    {
+      "author": "Brett Crowley",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Hands down, the team over at Newport Beach Aston Martin is the best. Amidst the beautiful ocean backdrop of Crystal Cove is the nicest Aston inventory you'll find. Their team’s easy approach and professional demeanor alongside the beach setting make visiting an unforgettable experience. Bamford and Martin would be very proud. Thank you for an amazing hole in one gold event at Pelican Hill. Having the chance to play and share the greens with Jeff and the team was a treat… I still can’t believe I missed it by just 3 feet (at least that’s my memory). Thank you to Raylene the culture ambassador and Dana, Client Manager. My friends and I were treated so well. Thank you again, Dana for making us feel like celebrities. I’ll be back in soon to say hello and look at the new “Vanquish”…in the mean time I’ve gotta practice on my ‘hole in one’ stroke."
+    },
+    {
+      "author": "Richard DeRisio",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Another great service experience on my DB11 from the team at NB A-M.  Fast, courteous and always done right whether routine maintenance or a tire repair.  I drove the new Vantage as a loaner, which was terrific.  I'm a car/motorsports enthusiast and Aston Martin really delivers on performance and style.  Kudos, also, to the great sales team and the cool cars they've put into inventory at the dealership."
+    },
+    {
+      "author": "Tom R",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Working with Tim and the team at Aston Martin Newport Beach was one of the easiest and comfortable car purchasing experiences I have ever been through.  Great communication and simple transaction!  Appreciate you guys!  Thank you!"
+    },
+    {
+      "author": "David Miller",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "I just purchased my first Aston Martin Vantage 2020!  What a car and what a dealership. I cannot even begin to tell you how happy I am with the whole experience. Best decision I have ever made!"
+    },
+    {
+      "author": "abdo akil",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "Great service. Very professional\nCar was cleaned and ready to use.\n."
+    },
+    {
+      "author": "Emerson Fersch",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Tim Shelton was professional, fun, and made this experience memorable. I am grateful to have worked with him and Newport Beach Aston Martin. Love my DBS!"
+    },
+    {
+      "author": "paul redman",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Joey was great, he was extremely responsive, organized the collection and delivery of the vehicles from Florida to California. Fantastic experience, hopefully going back to him for our next Aston Martin!!!"
+    },
+    {
+      "author": "Michael Schreter",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Mark makes servicing my Aston Martin 2024DBX easy. Another unsung hero of the Aston Martin family and reputation."
+    },
+    {
+      "author": "Amir Askari",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Listen.. when I say Joey Moccia is the friend you WISH you had.. I mean it.\n\nFor starters, the lot is perfectly situated along PCH, easy access, where test drives turn into dream drives.\n\nJoey will treat you with a genuine level of respect; no filler or unnecessary tactics. Each car has a unique spec with an incredible story. Oh & it doesn’t hurt when your favorite Car YouTuber frequents this establishment [shoutout to Doug].\n\nCan’t wait to return when the time is right & I see my perfect spec :)"
+    },
+    {
+      "author": "Patricia Lococo",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "My husband and I  bought a Mercedes yesterday from Yamin Faraj. He was a pleasure to work with. He was competent, and did not pressure us in any way. We are pleased with the car and the experience."
+    },
+    {
+      "author": "Chuck Wade",
+      "rating": 5,
+      "date": "11 months ago",
+      "text": "Mark was very professional and also quite accommodating. My needs were unique and he took great care of them."
+    },
+    {
+      "author": "John Clearman",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "Tim is a wonderful guy here, they have great service and amazing cars there. Would go again!"
+    },
+    {
+      "author": "JAMES ELLIS",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Called the dealership and talked with the General Manager (Mr. West)\nHe was very helpful in handling my issue and I want to thank him again for his help\nMerry Christmas and Happy New Year to the entire staff at Aston Martin Newport Beach.\n\nThanks Again\nJames Ellis"
+    },
+    {
+      "author": "brian gerstein",
+      "rating": 5,
+      "date": "11 months ago",
+      "text": "Fantastic! The entire process was great from start to finish. The way I was treated as a potential client was more like a new friend being invited to the party."
+    },
+    {
+      "author": "Marc Jang",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Tim is the consummate professional and a brand expert. The entire process was seamless and met my every expectation."
+    },
+    {
+      "author": "Robert Levin",
+      "rating": 5,
+      "date": "Edited 4 months ago",
+      "text": "Mark, at the Service Center is always very organized and detailed. He communicates throughout the service call. When additional service is needed while the car is being serviced he lets you know ."
+    },
+    {
+      "author": "Norman Kennaugh",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Mark is professional, a reliable and responsible person. High standard service, and can tell they have great respect to the brand. highly recommended."
+    },
+    {
+      "author": "Paul Jeffrey",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Mark was great, the repair looks like new and I appreciate that they kept the car parked inside given I just had it detailed"
+    },
+    {
+      "author": "Peter Longo",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Kyle is incredibly helpful . Very accommodating dealer and helped me troubleshoot an issue even though I didn’t buy the car here .  Even followed up to see how it turned out . Highly recommended"
+    },
+    {
+      "author": "John Britto",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Nice job. Good communication, efficient, polite."
+    },
+    {
+      "author": "Jocelin Thomas",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Awesome dealership, the receptionists welcome you with open arms, the sales staff is very helpful and knowledgeable, would recommend to anyone looking for this type of luxury."
+    },
+    {
+      "author": "Simon Walker",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Exceptional service and highly communicative team. Always first class."
+    },
+    {
+      "author": "Nitesh M",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "They gave me the best experience of the brand. I am definitely your future customer!\n\nThank you."
+    },
+    {
+      "author": "John Statsura",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Do you got the classic james bond aston martin ?"
+    },
+    {
+      "author": "Rick Salas",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Great place to purchase a vehicle.  Ask for Tim Shelton."
+    },
+    {
+      "author": "Bhanu Kalvakota",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": "I recently bought a 2016 Aston Martin Vanquish and the staff helped out a lot. Thank you Gary."
+    },
+    {
+      "author": "Charles Gnarlson",
+      "rating": 5,
+      "date": "14 years ago",
+      "text": "Experience couldn't get any better from here. Makes me want to go through the whole process again. Staff is impeccable.  Thank you Gary"
+    },
+    {
+      "author": "Vincent Aiello",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Tim Shelton was a pleasure. Thank you for everything"
+    },
+    {
+      "author": "Fred Scheler",
+      "rating": 5,
+      "date": "Edited a month ago",
+      "text": "Up front with pricing and explained all work being performed."
+    },
+    {
+      "author": "M Rayban",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Class-Act. Very welcoming and warm."
+    },
+    {
+      "author": "Victor Topete",
+      "rating": 5,
+      "date": "Edited a year ago",
+      "text": "Excellent service and true professionals."
+    },
+    {
+      "author": "J. P.",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Aston Martin...need I say more?"
+    },
+    {
+      "author": "Ralph Buchanan",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Great service and pleasant experience!"
+    },
+    {
+      "author": "Ray Hsieh",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Bjorn is the man!!!! for you Aston Martin..."
+    },
+    {
+      "author": "Marcial Landa",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Where I come to shop for my next ride."
+    },
+    {
+      "author": "Ray Juarez",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Nicest people ever"
+    },
+    {
+      "author": "Julio Rivera",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Incredible"
+    },
+    {
+      "author": "Julio Ortiz",
+      "rating": 5,
+      "date": "Edited a day ago",
+      "text": "Being a car dealer owner myself, i can say that the buying experience was excellent. I will highly recommend the dealership and its team, especially Mr. Timothy Shelton. All my future Aston Martin buys will definitely be with them."
+    },
+    {
+      "author": "David Fazio",
+      "rating": 5,
+      "date": "Edited a month ago",
+      "text": "Simply said, it was fantastic.  Friendly, fun, knowledgeable and zero pressure.  When I buy another Aston-Martin, you can bet the ranch it will be from Clayton."
+    },
+    {
+      "author": "Pat Namanny",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Mark was pleasant and responsive to deal with. He kept me reasonably informed about the service and I'm pleased with the results."
+    },
+    {
+      "author": "Sean Boileau",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Tim Shelton was an excellent sales representative when my best friend and I stopped by yesterday. Super friendly, non-pushy, informative, honest about the pros and cons of the car my friend was considering. Honestly, car salesmen wouldn't have the reputation they have if everyone handled it with genuineness and sincerity like Tim did, yesterday.\n\nWhile I just bought a car last week, my next car may likely be another Vantage, and I will 100% reach out to Tim the day I decide to make that purchase, as a first step.\n\n(The views of the ocean from this dealership are kind of epic, as well... and their inventory is the stuff of Cars & Coffee daydreams)"
+    },
+    {
+      "author": "Isaac T",
+      "rating": 5,
+      "date": "2 months ago",
+      "text": "My experience with Clayton at Aston Martin Newport Beach was nothing short of outstanding.\n\nFrom the moment I walked into the dealership to the unveiling of my car, the service was absolutely top-notch. Clayton was extremely welcoming, professional, and genuinely attentive. The entire team made the atmosphere feel warm and family-oriented while maintaining the highest level of professionalism.\n\nThe buying process was incredibly smooth — everything was handled efficiently and transparently. In fact, the paperwork and final steps took only about 20 minutes. That level of preparation and organization speaks volumes.\n\nThis isn’t my first experience with them, and they’ve consistently delivered excellence. I truly wouldn’t even consider going to another Aston Martin dealership. If you’re looking for a seamless, premium buying experience, Clayton at Newport Beach is the only place to go. Highly recommended!!!!!"
+    },
+    {
+      "author": "Hugh Eaton",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Clayton was everything you want in customer care when buying a new car. Extremely polite, helpful, and incredibly knowledgeable. Truly made the process a joy. How it should be done"
+    },
+    {
+      "author": "bill voss",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "I recently bought an awesome Vantage F1 Edition Roadster and just wanted to give a shout out to Aston Martin Newport Beach for the great experience. Clayton McEuen was great to work with! He's very knowledgeable about the Aston product line and is a total professional. He got my purchase completed quickly and easily. Very well done!"
+    },
+    {
+      "author": "Aaron Michael",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "John M",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Scott Smith",
+      "rating": 5,
+      "date": "a week ago",
+      "text": "Thanks Scott for the five stars! We appreciate your business and the opportunity.\n\nJeff West\nGM, AMNB"
+    },
+    {
+      "author": "Glenn Etow",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Glenn. we really appreciate your review and five stars! It takes a team to deliver a Red Carpet Experience and we are very proud of the AMNB team. We look forward to seeing you again soon!\n\nJeff West\nGM, AMNB"
+    },
+    {
+      "author": "Keanu Tran",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Hi Keanu,\nThank you for taking the time to leave a review. We strive for excellence and giving every customer a red-carpet experience, so we are excited to hear you had a five-star experience with our team. Take care!"
+    },
+    {
+      "author": "Emanuele Riccardi",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": ""
+    },
+    {
+      "author": "Jeri Perkins Upton",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Brandon",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Eric Jackson",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Bryce Miller",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Corey Licht",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": ""
+    },
+    {
+      "author": "walid Ayache",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Walid, thank you for sharing your positive experience! Sincerely, Aston Martin of Newport Beach"
+    },
+    {
+      "author": "Daniel Young",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Daniel, we are so pleased you enjoyed your visit to Aston Martin of Newport Beach! Sincerely, Aston Martin of Newport Beach"
+    },
+    {
+      "author": "Shawn Yasharpour",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Thank you for the five stars, Shawn! We appreciate it!"
+    }
+  ]
+}

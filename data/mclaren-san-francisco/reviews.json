@@ -1,0 +1,850 @@
+{
+  "source": "google_maps",
+  "query": "McLaren San Francisco, 4192 El Camino Real, Palo Alto, CA 94306",
+  "url": "https://www.google.com/maps/place/McLaren+San+Francisco/@37.4104095,-122.1237304,17z/data=!4m8!3m7!1s0x808fba7c7c2c7d9d:0xfbc4cc440e8e1c0e!8m2!3d37.4104095!4d-122.1237304!9m1!1b1!16s%2Fg%2F1hdz4qxpc?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "scrapedAt": "2026-06-18T10:00:42.115Z",
+  "overall": null,
+  "totalExtracted": 140,
+  "reviews": [
+    {
+      "author": "Hollind Van Eijl",
+      "rating": 1,
+      "date": "a year ago",
+      "text": "Incredibly dishonest people. Tried to place 10k deposit on McLaren 600lt, wouldn’t accept deposit anlesandro assured me if I put in a credit app they would not sell it from under me. An hour after submitting my app they tell me someone else is in filling out an app on the car. Would expect more from a McLaren dealership. Very shady tactics, avoid at all costs."
+    },
+    {
+      "author": "A P",
+      "rating": 1,
+      "date": "Edited 2 years ago",
+      "text": "Can't belive I'm writing a bad review for a McLaren dealer but here we are. I had worked out a deal for a used car they had that the gm savanna was well aware of. I was told by the sales rep that we will check out a paint issue with the r8 first thing in the morning and proceed. The next day blew my mind. I get a text from the rep saying savanna had sold the car that morning knowing there was a deal in place. The rep and myself were very confused but they didn't want to take the hit because the car sat too long. I understand that but not when the car was spoken for.\n\nI was then given the phone number for Savanna. Sent text and calls asking to reverse that sale as they still had the car on the lot. I'm not sure why she even has a phone as she didn't even bother responding. I called the store directly a few times and every time she was \"in a meeting\" never even had the courtesy to respond. Worst customer service I've ever seen from a luxury dealership.\n\nEdit add. I said i would buy the car not hold it i said deal.. Thr car was not sold to a nother client but it was wholesaled out before even reaching out to me. This was poor communication between the gm and the rep.\n\nNo one reached out to me to confirm any story so your investigation was one sided"
+    },
+    {
+      "author": "Scot Hallberg",
+      "rating": 1,
+      "date": "6 years ago",
+      "text": "I just had a discouraging interaction with a sales manager concerning a used car. He insisted that the car didn't have a dent in it when I questioned him concerning the on-line pictures. He said that it was only a reflection in the camera. When I asked him to take another picture of the area of concern he then came clean. How can you trust? No sale!"
+    },
+    {
+      "author": "Kelly Mckee",
+      "rating": 1,
+      "date": "4 years ago",
+      "text": "i bought a used audi q5 back in february and still have not received my plates or registration. i have called them and spoke with several managers and still nothing. dmv says they never filed the appropriate paper work and theres nothing i can do but report them to dmv investigation unit. I'm very frustrated.  would not recommend doing business with them. the two managers that have been zero hep, are shawn and edison. also brandi has not been any help. no one calls me back. do not do business there."
+    },
+    {
+      "author": "Heli Batista",
+      "rating": 1,
+      "date": "a month ago",
+      "text": "The car came broke"
+    },
+    {
+      "author": "Tay Tay",
+      "rating": 1,
+      "date": "5 years ago",
+      "text": "Should have sold DannyP the car ¯\\_(ツ)_/¯"
+    },
+    {
+      "author": "Alex Tarazi",
+      "rating": 1,
+      "date": "9 years ago",
+      "text": "Trash"
+    },
+    {
+      "author": "Shawn",
+      "rating": 2,
+      "date": "Edited 5 years ago",
+      "text": "f I had written this review a year or two ago, it would be a 4 or 5 star review. After lusting after a new McLaren for quite some time, I was fortunate enough to work with Alessandro Ribola (sadly, has moved from the area) to acquire a new 570s spider. The entire experience and subsequent service visits were great, thanks in part to great customer service from their service coordinator.\n\nFast forward to 2020 and things have really declined in terms of customer focus, both at their parent Los Gatos Luxury Cars (where I bought an Aston Martin a few years back).\n\nStarting with a poor service experience where a part fell off my car after I got home AND a recall that was completed incorrectly. Culminating with my efforts to determine next steps with my car as I start thinking about the next one  . . . crickets from the Sales Manage (who I had done business with before at LGLC)  I contacted and then the equivalent of a 'shrug' from the next salesman I contacted.\n\nBusiness must be booming if you can treat repeat customer like this.\n\n3 strikes in  months, I will take my business elsewhere in the future.\n\nPS: The car itself has been awesome. :)"
+    },
+    {
+      "author": "Thomas Antos",
+      "rating": 3,
+      "date": "3 years ago",
+      "text": "Total incompetence Boight a car and they shipped with no temp tags. Say the font do that. BS. Then titled car in Cali when clearly stated Florida.\nHave a car for two months now that I can’t drive because they do not know what is going on.\nThank you\nWish I knew better."
+    },
+    {
+      "author": "Pascual Tenahua",
+      "rating": 3,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Fabrice Di Meglio",
+      "rating": 3,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Carlos Alberto Huerta",
+      "rating": 4,
+      "date": "6 years ago",
+      "text": "Fancy"
+    },
+    {
+      "author": "Stan Baginskis",
+      "rating": 4,
+      "date": "9 years ago",
+      "text": "Fast cars!"
+    },
+    {
+      "author": "Antoine Brooks",
+      "rating": 4,
+      "date": "4 years ago",
+      "text": ""
+    },
+    {
+      "author": "Darrel Brown",
+      "rating": 4,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Tushar Berariya",
+      "rating": 4,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Andreas Schmidt",
+      "rating": 4,
+      "date": "8 years ago",
+      "text": ""
+    },
+    {
+      "author": "Paula Liebner",
+      "rating": 4,
+      "date": "9 years ago",
+      "text": ""
+    },
+    {
+      "author": "Blue Knight",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Once again, I am beyond thrilled with the purchase of the McLaren Artura from Navin (3rd car purchased in the last six years).  From test drive to completing the purchase, the process was simple and quick.  Keep up the excellent work, McLaren San Francisco!"
+    },
+    {
+      "author": "Raven Harris",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Just got my new maclaren shipped to me across the country all thanks to Navin. Professional and very knowledgeable. Was able to call him and get everything from financing to vehicle walkthroughs from him . He’s very responsive and makes sure to guide you through every step of the purchase. I’ll be coming back for my P1 🤝 …"
+    },
+    {
+      "author": "Kyle Patton",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Top marks for McLaren San Francisco. Whether new to the brand, or an experienced enthusiast, Sales Manager Navin Indigahawala will make the sale an enjoyable experience. His years of experience with McLaren are evident, putting the right model with the right client, while maintaining upfront honesty and pricing transparency. For a sports car/supercar dealer, smaller shop with a personal touch, an obviously currated selection, and very active with their client group. Further, Dan Pokarney, Service Direcor, is a pleasure to work with, and quick on the response. Looking forward to many happy miles, thanks again team…"
+    },
+    {
+      "author": "Michael Johnson",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "Our sales person Ali was amazing he went above and beyond for us. He answered all our questions and made our car buying experience stress free. Thank you Ali!"
+    },
+    {
+      "author": "Syed Hasan",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Sheik Ali was amazing throughout the entire process. From when I sent that I wanted the car to making sure delivery was on time and properly done. I cannot say enough about his professionalism. Very easy to talk to and his replies were always prompt. Thanks for such a seamless transaction and I cannot wait to get more cars from this dealership! Thanks!"
+    },
+    {
+      "author": "Laurence Nicholas",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Amazing service. I came in looking for a 2022 Honda Accord Sport 2.0t they had in and came out with a smile on my face :). I've never been more happy to purchase from a car lot and it was my first at a supercar one. Thank you to the staff, especially Mr.Ali, for the experience!"
+    },
+    {
+      "author": "Claudia G",
+      "rating": 5,
+      "date": "a month ago",
+      "text": "My service advisor Henry was so friendly and relatable. He made the experience pleasant."
+    },
+    {
+      "author": "Marin Realtors",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "I purchased my dream car thank you so much all of you guys really nice customer service"
+    },
+    {
+      "author": "skylar Schacht",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "We took our Marine Veteran son there a couple weeks ago. He is at the VA poly trauma center with a severe TBI. Has to ware a safety helmet. The people knew we were not there to buy a car but we’re so compassionate and nice. We wanted to buy him a Mclaren shirt but they gifted it to him instead. The gesture made my heart melt and reminded me that there are still wonderful people in this crazy world we live in . THANK YOU  you have a wonderful Dealership and outstanding staff."
+    },
+    {
+      "author": "Lyle Rychlik",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Amazing customer service! we travelled from out of the area and had no luck with the other car lots until we got to McLaren of San Francisco and met with Sheik Ali, who help us get what we wanted, amazing work! Got my business for life and will definitely be back for our future purchases thank you Sheik Ali!"
+    },
+    {
+      "author": "Rajat Verma",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "This review is specially for Navin who is a Sales Manager at Mclaren San Francisco. If you want to buy your dream McLaren, then Navin is the person who can help in making your dreams come true. I was quite impressed by his willingness to go above and beyond to make the deal possible for me and achieve what I was looking for. He made a statement which struck a chord with me - \"It's not about making the easy deals work, it's about how you can make the tough deals work and give customer what he desires for\".  He helped me with my leasing approval by talking to various banks and getting the deal closed within due time. He was prompt in replies and follow ups and made sure to update me on same.\nThe whole team at McLaren San Francisco takes care of you while patiently listening to all your queries and getting the deal done as per customer preferences.\nThanks a lot Navin and McLaren San Francisco Team(Scott, Shawn and Alessandro) for your assistance in making my dream come true."
+    },
+    {
+      "author": "Jim",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Trust, transparency, and follow-up are some of the qualities I have found in dealing with Navin Indigahawala at McLaren of San Francisco. Navin went out of his way to ensure the very best long distance purchasing experience one could possibly have. Almost like a mind reader, he was one step ahead of my questions on the status of things. I can highly recommend the team here based on a very positive overall experience."
+    },
+    {
+      "author": "Joshua Sammons",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "One of the best car buying experiences I’ve had. Navin was friendly, informative, and straightforward. No upselling, no shady sales tactics; I truly felt he had my best interest at heart. Would definitely come back."
+    },
+    {
+      "author": "Giuseppe Distefano",
+      "rating": 5,
+      "date": "10 months ago",
+      "text": "Perfect client experience. I found the car I wanted from McLaren San Francisco, and when I arrived, Navin immediately helped me and made me his priority. He took the time to work through the financing and handled all tasks from start to finish effortlessly. I drove home in a beautiful new sports car with a big smile. I will most likely be working with Navin again for my future car buys and sales.\nThank you."
+    },
+    {
+      "author": "Daniel France",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Bought my Mclaren from them from across the country, Ali made the process super easy and accommodated me with all the pictures and videos I requested, and was upfront about all the minor imperfections in the car, 10/10 great people and will use them again for my next Mclaren"
+    },
+    {
+      "author": "רועי אבוטבול",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Ali provided exceptional service, going above and beyond even after I purchased the car. His professionalism, attentiveness, and friendly demeanor made the entire experience outstanding. Truly top-notch customer care!"
+    },
+    {
+      "author": "Xiao",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Bought a McLaren artura here. Amazing experience! Thanks for Navin! If u wanna a McLaren, go ask Navin!"
+    },
+    {
+      "author": "Austin Lee",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Navin is the man! If you visit McLaren San Francisco, ask for Navin and you won't be disappointed. His customer service is second to none, he is very patient and will work with you to get the deal done. Super happy with my overall experience at McLaren of San Francisco."
+    },
+    {
+      "author": "simon pantoja",
+      "rating": 5,
+      "date": "Edited 6 years ago",
+      "text": "I took my boys to get a sneak peek and the guy Scott was polite , helpful and very accommodating to my kids. My oldest has goals of being a customer in his near future, and Scott made that tangible! Thanks McLaren & Scott"
+    },
+    {
+      "author": "Arjun Bhatia",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "I recently had a seamless experience purchasing a used car thanks to Ali! From start to finish, Ali was incredibly helpful and provided prompt communication every step of the way. He made the entire process smooth and stress-free. I highly recommend working with Ali for anyone in search of a hassle-free car buying experience!"
+    },
+    {
+      "author": "Robio Fischer",
+      "rating": 5,
+      "date": "7 months ago",
+      "text": "I highly recommend this place I bought my dream cars and very friendly staff. I would definitely buy another car here thanks"
+    },
+    {
+      "author": "Victor",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "I recently had the pleasure of purchasing a car from Alessandro at McLaren San Francisco. He is one of the best sales associates i've ever worked with. He wasn't pushy and smuggy like most salesmen. From the moment I walked in, Alessandro greeted me with a warm smile and genuine enthusiasm. His knowledge about the vehicles and their willingness to listen to my needs truly set them apart. They patiently answered all my questions and took the time to ensure I had the best possible buying experience. What truly stood out was their dedication to making the entire process smooth and stress-free. Alessandro went above and beyond to accommodate my schedule and make sure every detail was taken care of. Their professionalism and attention to detail were remarkable. I highly recommend Alessandro to anyone in search of a new vehicle."
+    },
+    {
+      "author": "Oggy Abohwo",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "My affiliation with McLaren of San Francisco dates back to about 4 years. I have purchased a total of 3 cars from them through my fantastic sales representative Navin. Working with Navin is always such an amazing experience as he provides all requisite details of the car options and ultimately makes both decisions on model and price point painless. I have just purchased the Atura Spider which I am loving every minute of. Thank you so much for your continued spectacular service, Navin. I feel part of the McLaren family due in part to you."
+    },
+    {
+      "author": "evan h",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Wish i could go with 6/5 instead of 5/5. Ali was awesome to work with, he got my loan approved super quickly and went above and beyond to lock in the 1 year coverage + get brand new tires on right before pickup. 100% recommend"
+    },
+    {
+      "author": "Randy Sherwood",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Navin was an absolute pleasure to work with, and demonstrates true integrity in the auto sales industry; and McLaren San Francisco impressed me in their transparency and general lack of junk fees that so permeate the entire auto buying experience at most dealerships.  I expected buying a car from out-of-state to be a pain, but Navin made sure I had all the information I needed to navigate the process.  And when the shipping company created some problems, they were quick to help rectify them.  If I'm ever in the market for another McLaren, they'll be the first place I speak with."
+    },
+    {
+      "author": "Aunkur Arya",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Jonathan Ruedas (Service Director) was extremely helpful and went above and beyond to rectify a few small issues I had with a car I'd purchased from an out-of-state McLaren dealer. He approached the situation as if I'd bought it from McLaren SF. He's excellent to work with. A++"
+    },
+    {
+      "author": "Darren Lau",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "This review is specially for Navin who is a Sales Manager at Mclaren San Francisco. Where do I start with this gentleman. He exceeded every expectation I had at any dealership. I love cars, and I feel like he made the process not only easy, but special. Even though he didn't had to, he wanted to make me happy with my purchase. He went above and beyond to make the whole process seamless and I was so happy I met him. This is my first Mclaren, but it won't be my last as long as he is around. This brotha is special and he is TOP CLASS sales. Genuine, friendly, efficient, thorough, everything I could beg from. I couldn't get that from Maserati, nor any car brand I have worked with. Thats why he represents Mclaren, because they are top of their class. Thank you for my beautiful car, I appreciate you SO MUCH. He needs a raise, promotion because he can represent the brand!"
+    },
+    {
+      "author": "Charles",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Great dealership. Friendly staff and some amazing cool cars to check out.\n\nHighly recommend Navin who's been doing this since McLaren started and knows all the details about all the cars. If you're looking to get a McLaren you should definitely talk to him."
+    },
+    {
+      "author": "Paul Lee",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Bought an R8 there and had one of the best sales experience ever. Dealing with Veronica and Edison was super nice, very professional and courteous.  Unfortunately, there were some post sales issues but they handled it better than any other dealer would in their place. Highly recommend!"
+    },
+    {
+      "author": "Kalyan",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Just bought a car with sales manager Navin’s help and relied on his word from the very beginning till the car was delivered to me. Am I glad that I trusted him as the car was not only like it was described but also came with certain addons worth plenty more. Couldn’t be happier with these wonderful folks. Thanks again Navin."
+    },
+    {
+      "author": "Patty Lewis",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "While I have not purchased a vehicle from this dealership, I have had the pleasure of dealing with one of their salespersons, David Holly. He was key to solving an issue that I had and even though it was not In his wheelhouse, he followed through with me until it was resolved. His initiative and caring nature is a great asset to this company. Thank you David for everything - You are the Rock Star!"
+    },
+    {
+      "author": "Khurram Ahmad",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Great people to deal with. If your looking for a great deal and great service contact Navin. He made my transaction very easy. He's a great guy and loves what he does. Never met a better sales person in my life.  I bought my first ever Mclaren from him."
+    },
+    {
+      "author": "Abraham Ramadan",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "I looked all over the map for a McLaren and Mr. Navin Indigahawala and Mclaren San Francisco found my dream car gave me the best deal I can imagine excellent excellent customer service couldn’t ask for anything better definitely would refer this dealership in this sales manager to all my friends who need cars these people give you great deals and great customer service and don’t leave you hanging thank you again for all you did."
+    },
+    {
+      "author": "YuvRaaj Madra",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Walked into McLaren SF, I was instantly greeted by a friendly & trustworthy Navin. Never once did He give me a reason to question his character or salesmanship. He paid attention to every want and need & answered all of my million questions with patience and integrity. We finally landed on a Storm Gray 2020 McLaren GT. I’ve been wanting one for a while, & he gave me a deal I couldn’t refuse. The transaction was extremely smooth from A-Z. Navin got it done in no time, had the paperwork ready upon my return, got me in and out in minutes. He definitely values his clients and their time. If you are in the market for a McLaren or any exotic car & want royal customer service, then Navin is your man. Navin is a man who loves what he does, you can tell by the way he carries himself in business. Thank you Navin & McLaren SF!"
+    },
+    {
+      "author": "Faraaz Osmani",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "I cannot stress enough that if you're interested in inquiring about a McLaren you need to reach out to NAVIN!!! This was my first experience ever purchasing a car of this caliber and he made the transition seamless, his knowledge about the vehicle, his patience in helping me decide which car would be the best fit and the biggest factor which was how easily he was to get a hold up, picked up every time to to answer any questions or concerns. I could not be more happy with my recent purchase and without Navin none of it would be possible!!!"
+    },
+    {
+      "author": "Brian Biskeborn",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Great service department. I didn't buy my 720S here, but they've resolved several hard-to-diagnose issues. Jonathan responds quickly and knows his stuff."
+    },
+    {
+      "author": "Alexio Perez",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "I took my 9 year old son to see his dream car today. Although we had no intention buying the customer service was off the charts. They made my Son's day and almost sold me on the new 2021 McLaren. The were also 2 different parties being treated with the same service which each drove off with a white mclaren and the other with a purple. If i have an extra 100 to 200k id drive off in the black one"
+    },
+    {
+      "author": "Road Adventures",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Took my 12c in for my annual service as they are my local dealer and service center for NorCal. Dave and Carlos were very great to work with. They also took care of a odd ball issue I had with the AC. For all McLaren owners, it is worth the time and effort to build a relation ship with McLAren SF as they are top notch. (M3dragon - MClife)"
+    },
+    {
+      "author": "Patrick Mun",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Navin was an absolute pleasure to work with and provided an exceptional car buying experience."
+    },
+    {
+      "author": "Jamal Hasnat",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Fantastic dealer with a vast inventory of new cars. Most of their used cars were consignment vehicles... kind of odd."
+    },
+    {
+      "author": "Kent Littlehale",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "I have been a customer for over 8 years and have had consistently great service from everyone I have interacted with in both sales and service. Top Notch dealership!"
+    },
+    {
+      "author": "Cristiano Sacchi",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "I have been doing business with McLaren San Francisco since 2015 (got a 650S and a 720S from them) and they have always been impeccable in sales and service."
+    },
+    {
+      "author": "Maximilian Scholucha",
+      "rating": 5,
+      "date": "8 months ago",
+      "text": "Personnel were very kind and showed me around the cars"
+    },
+    {
+      "author": "Patryk AZ",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "If you have a million in your pocket it's worth to check this place :)"
+    },
+    {
+      "author": "steve paxton",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "I was just there to drool and dream. What a cool dealership allowed us to come in and take pictures really friendly. Maybe some day..."
+    },
+    {
+      "author": "Gary Brauch",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Bay Area McLaren owners are so fortunate to have a dealer of the caliber of McLaren SF. Sales and service teams are both excellent!"
+    },
+    {
+      "author": "Hari Kumar",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Alessandro Ribola and his colleagues make you very welcome and there is no snottiness here. They see everyone as a potential customer even if you are not!"
+    },
+    {
+      "author": "Mark McCulloch",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Eye candy. Just went in there for fun. It says to tell people what you ordered. More winning lottery tickets."
+    },
+    {
+      "author": "Sami Arain",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Ali is the man! Always a great experience working with him."
+    },
+    {
+      "author": "Mike G",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "The 570S is amazing.  More than one could expect in this exilerating high performance gem."
+    },
+    {
+      "author": "chris schott",
+      "rating": 5,
+      "date": "Edited a year ago",
+      "text": "Good people. Jonathan is very professional, and great about getting back to you"
+    },
+    {
+      "author": "Jeff Baker",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "I was met with a knowledgeable and help staff when trailering in my 650s from Oregon for service."
+    },
+    {
+      "author": "Brian Epstein",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Navin was very attentive.  He sold me a car from across the country and it was as described."
+    },
+    {
+      "author": "Karen Morris",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "My son named after the F1 McLaren race car... He loved coming to see the McLaren in person"
+    },
+    {
+      "author": "Marcin Wójcik",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Great cars, beautiful design."
+    },
+    {
+      "author": "Steven Seabron",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Another place I frequently drop off great looking McLaren's!"
+    },
+    {
+      "author": "Sanu Francis",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Just went to see the cars when I went for my holidays at Palo Alto an the cars are stunning and the price too"
+    },
+    {
+      "author": "Benjamin Sloss",
+      "rating": 5,
+      "date": "Edited 6 years ago",
+      "text": "Alessandro is the best. Excellent service department as well."
+    },
+    {
+      "author": "Roger Layton",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Sweet rides... Even if they are a bit out of my price range."
+    },
+    {
+      "author": "Brunettebambi007",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "I just like to drool over the shiny sports cars. I can't afford anything there."
+    },
+    {
+      "author": "Glen Finish Line Painting",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Your looking to buy a McLaren.  This is your place."
+    },
+    {
+      "author": "Pavel Balshakou",
+      "rating": 5,
+      "date": "Edited 10 years ago",
+      "text": "Very exciting. A lot of Lambo in one place"
+    },
+    {
+      "author": "Kevin G.D",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Excellent customer service. Took me seriously as a customer."
+    },
+    {
+      "author": "Eileen Cochran",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Awesome place. Ryan is terrific."
+    },
+    {
+      "author": "Alvaro Fuentes Vasquez",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "McLaren Rules"
+    },
+    {
+      "author": "Joshua Bauer",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Really nice staff, great experience!"
+    },
+    {
+      "author": "Xin Chen",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Navin is good sales."
+    },
+    {
+      "author": "Sam Carman",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "The nicest staff in the world!"
+    },
+    {
+      "author": "Yunus Baday",
+      "rating": 5,
+      "date": "9 months ago",
+      "text": "Friendly"
+    },
+    {
+      "author": "Scott Gross",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Best sandwiches in the area"
+    },
+    {
+      "author": "Adam T",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Great service"
+    },
+    {
+      "author": "Grigoriy Dubyago",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": "Amazing selection"
+    },
+    {
+      "author": "Luis Pineda",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "AWESOME YELLOW P1"
+    },
+    {
+      "author": "Sarah Fagan",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Excellent service!"
+    },
+    {
+      "author": "Tejas Chaphalkar",
+      "rating": 5,
+      "date": "12 years ago",
+      "text": "Awesome! Simply awesome!"
+    },
+    {
+      "author": "David Holly II",
+      "rating": 5,
+      "date": "5 years ago",
+      "text": "Mclaren is incredible"
+    },
+    {
+      "author": "RANDY Marsh",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": "Top notch service"
+    },
+    {
+      "author": "M K",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Navin is the GOAT 🐐 …"
+    },
+    {
+      "author": "Don Gray II",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Great selection!"
+    },
+    {
+      "author": "Mailer W",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": "Niceee"
+    },
+    {
+      "author": "k selbi",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Great inventory"
+    },
+    {
+      "author": "Francisco Javier Taylor",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "One Field of dreams"
+    },
+    {
+      "author": "Garnett Silver-Hall",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": "AWESOME"
+    },
+    {
+      "author": "Brian",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": "Amazing Staff"
+    },
+    {
+      "author": "Mark",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": "Cool thanks"
+    },
+    {
+      "author": "Gabrijel Bejić",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": "Loved it...."
+    },
+    {
+      "author": "MARYWUASSE VICTORIA",
+      "rating": 5,
+      "date": "Edited 4 years ago",
+      "text": "Super cars"
+    },
+    {
+      "author": "Tai bai Jiang (自由人姜太白)",
+      "rating": 5,
+      "date": "a year ago",
+      "text": "Great place, great car."
+    },
+    {
+      "author": "Titus Winders",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": "Thank you for taking the time to leave this 5-star rating, Titus! We hope to work with you again!\n\n\n\n\nSincerely, \nMcLaren San Francisco"
+    },
+    {
+      "author": "Humam Tamimi",
+      "rating": 5,
+      "date": "2 years ago",
+      "text": ""
+    },
+    {
+      "author": "Gavin “Gavin”",
+      "rating": 5,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Juliano Manica",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": "Dream cars. Beautiful...."
+    },
+    {
+      "author": "Tony Labej",
+      "rating": 5,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Sheik Ali",
+      "rating": 5,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Darius Veron",
+      "rating": 5,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Josh Ryder",
+      "rating": 5,
+      "date": "a year ago",
+      "text": ""
+    },
+    {
+      "author": "Abbie Girl",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": ""
+    },
+    {
+      "author": "Tobias “Toby” Weingartner",
+      "rating": 5,
+      "date": "3 years ago",
+      "text": ""
+    },
+    {
+      "author": "Fariz Amiraliyev",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": ""
+    },
+    {
+      "author": "Kirit Patel",
+      "rating": 5,
+      "date": "4 years ago",
+      "text": ""
+    },
+    {
+      "author": "Jason K",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Elias Otero",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Steve Johnson",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "geegin",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Vic",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Beto Luna",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Adam Feldman",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Justin",
+      "rating": 5,
+      "date": "6 years ago",
+      "text": ""
+    },
+    {
+      "author": "Jeff Ogi",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Tonatiuh Fernandez",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Tiankata G",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Tarak Gandhi",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Frank Ruiz",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Carl",
+      "rating": 5,
+      "date": "7 years ago",
+      "text": ""
+    },
+    {
+      "author": "Alexei Isaev",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": ""
+    },
+    {
+      "author": "Shaylin H",
+      "rating": 5,
+      "date": "8 years ago",
+      "text": ""
+    },
+    {
+      "author": "Donovan Shore",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": ""
+    },
+    {
+      "author": "jer",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": ""
+    },
+    {
+      "author": "T. S.",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": ""
+    },
+    {
+      "author": "Colleen Schaefer",
+      "rating": 5,
+      "date": "9 years ago",
+      "text": ""
+    },
+    {
+      "author": "Alfonso Farfán Álvarez",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": ""
+    },
+    {
+      "author": "rushinroulette",
+      "rating": 5,
+      "date": "10 years ago",
+      "text": ""
+    }
+  ]
+}

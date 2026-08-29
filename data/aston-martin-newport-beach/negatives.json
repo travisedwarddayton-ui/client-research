@@ -1,0 +1,69 @@
+{
+  "source": "google_maps",
+  "query": "Aston Martin Newport Beach, 7776 E Coast Hwy, Newport Coast, CA 92657",
+  "url": "https://www.google.com/maps/place/Aston+Martin+Newport+Beach/@33.5713496,-117.8350458,17z/data=!4m8!3m7!1s0x80dcdfd569a99bbf:0x160f10e19e7be9a5!8m2!3d33.5713496!4d-117.8350458!9m1!1b1!16s%2Fg%2F1td1k91n?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "name": "Aston Martin Newport Beach",
+  "negativeCount": 10,
+  "reviews": [
+    {
+      "author": "Digital Khabib",
+      "rating": 1,
+      "date": "Edited a week ago",
+      "text": "Subject: British Bespoke, Digital Bust\n\nIn Gaydon, the engineering ethos is “Power, Beauty, and Soul.”\n\nThe Valkyrie’s Cosworth V12 revs to 11,100 rpm, its multi‑material carbon fiber tub offers supercar rigidity, and the electric motor fills torque gaps in milliseconds to create an otherworldly, seamless thrust.\n\nYet the digital gateway for Aston Martin Newport Beach—a globally top‑tier, oceanfront boutique dealership—operates with the unresponsiveness of a 2005 navigation unit.\n\nLive Systems Telemetry – Chrome UX Report (28‑day aggregate, Jun 2026)\n\nMetric\t75th Percentile\tStandard Ceiling\tStatus\nFirst Contentful Paint (FCP)\t2.7 s\t1.8 s\tNeeds Improvement (+50%)\n\nLargest Contentful Paint (LCP)\t11.5 s\t2.5 s\tPoor (+360%)\nSpeed Index\t8.9 s\t3.4 s\tPoor (+162%)\n\nTotal Blocking Time (TBT)\t580 ms\t200 ms\tPoor (+190%)\nTime to First Byte (TTFB)\t1.5 s\t0.8 s\tPoor (+87.5%)\n\nEmulated device: Moto G Power\tNetwork: Slow 4G throttling\tTool: Lighthouse 13.3.0 via Headless Chromium\n\nThe Arithmetic of Failure\n\nA mobile prospect exploring your DBX707 or V12 Vanquish sits through an 11.5‑second visual freeze before the largest content appears. During that time, the main thread is locked for 580ms—any “Check Availability” or “Build Your Own” button is unresponsive for nearly three times the 200ms standard.\n\nThe Aston Martin Contradiction\nThe Valkyrie’s hybrid powertrain shuffles energy in under 30ms to keep the car planted. Aston’s own engineers obsess over milliradians of camber angle and tenths of a Newton‑meter for throttle response.\n\nYet this dealer’s digital gateway cannot reliably deliver a server response in under 1.5 seconds—a TTFB target that basic CDN infrastructure solved a decade ago.\n\nEven your in‑car infotainment, sourced from Mercedes, has been publicly criticized for being “laggy, with fiddly menus” and “slower to respond than physical controls”. It seems digital unresponsiveness has become a brand signature.\n\nThe Governance Failure – “Power, Beauty, and … a Broken Website?”\n\nThis dealer is part of US Auto Trust and was just named “2024 Dealer of the Year in the Americas” by Aston Martin itself—the fifth Wings Award in seven years.\n\nThat “unparalleled luxury experience” explicitly includes your digital perimeter, and it is failing.\n\nWhy the neglect?\n\nBecause Aston Martin, like other allocation‑constrained marques, believes demand is so inelastic that prospects will tolerate an 11.5‑second LCP. That is true—until it isn’t.\n\nThe research is unequivocal:\n\nGoogle’s “Milliseconds Make Millions” study found that for the luxury vertical, a mere 0.1‑second site speed improvement increases “Add to Basket” progression by 40.1% and “Contact Us” by 20.6%.\n\nMeanwhile, the Japanese mass‑market retailer Rakuten 24 ran an A/B test on Core Web Vitals and achieved +53.37% revenue per visitor and +33.13% conversion rate.\n\nIf a supermarket website can capture that ROI while you can’t fix your hero images, the issue isn’t technical debt—it’s a willful governance choice.\n\nAston Martin: You want me to pay MSRP – or more – for a car that your own website hides from 136,000 potential buyers every single day?\n\nYou're asking me to subsidize your digital negligence. That's not a deal. That's a rescue mission.\"\n\nStructural Remediation Required"
+    },
+    {
+      "author": "Sean Vee",
+      "rating": 1,
+      "date": "4 months ago",
+      "text": "If you’re looking for a dealership that stands behind the Aston Martin brand, keep driving. This service department is a textbook example of \"bad faith\" and corporate hypocrisy.\n\nI brought my 2023 Vantage in for a CRITICAL RED BATTERY WARNING—a pre-existing safety failure that was documented before any modifications were even touched. Their response? They refused to work on the car because of \"modifications.\"\n\nHere is the kicker: This car was sold as a CERTIFIED PRE-OWNED (CPO) vehicle with aftermarket Renntech headers already on it. > Think about that. Aston Martin will happily \"certify\" and collect a premium on a car with high-end aftermarket hardware when it’s time to make a sale, but the moment that same car needs a warranty repair for an unrelated electrical short or a charging system failure, they hide behind the \"modified\" excuse. It is the height of intellectual dishonesty.\n\nYou cannot pick and choose when a modification \"voids\" a warranty just to dodge a repair bill—especially when the brand itself certified the car in that exact state! Under the Magnuson-Moss Act, they are legally required to prove a modification caused the failure. They didn't even try; they just saw an excuse to get out of work and took it.\n\nThey are happy to take your money, but they won't take accountability. If you have a car with so much as a different set of floor mats, they’ll probably try to blame your alternator failure on them. Absolute cowards. I’ll be taking this directly to Aston Martin Corporate and my legal team. DO NOT TRUST THIS SERVICE DEPARTMENT."
+    },
+    {
+      "author": "vintagehomebuyers ofoc",
+      "rating": 1,
+      "date": "11 months ago",
+      "text": "I inquired on the pre owned Aston martin vantage, went to the show room sunday morning they sales person sounded annoyed that I was there, was trying to trade my tesla in he did not even ask for my pay off so he had to redo the buyers agreement with my negative equity, then I filled out credit application. They promised me to call me back update I heard nothing, I called store they told me they could not get me financing through chase and thats the only bank they want to try, they told me I had to pay cash or get financing myself, they clearly dont care about customers, ended up purchasing another car. Galpin aston martin is better."
+    },
+    {
+      "author": "Bernard-François Taylor",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "I came into the dealer on previous occasions shopping for a new Aston as I wanted to give the brand a second chance. I previously purchased a Rapide from another dealer and it was lemon lawed at 1,100 miles and that left a bad taste in my mouth. Although my friend had a terrible experience, overall mine had been decent.\n\nWell that oddly changed. I received an email 7/1 at 3:23 p.m. to drive the new DBX 707. I immediately clicked the link and RSVP’d. I received a follow up email that my spot was confirmed. 7/3 at 3:42, I receive an email saying all slots were full. I find that funny considering each day and time was available at the time I booked. Today 7/8, I receive another email to sign up for the drive. I clicked the link again and all Sunday slots were still available. I find that odd as those are the slots I picked for myself, and they are available.\n\nI realize my reservation being canceled had nothing to do with available slots. I feel had my skin been a different color and I was throwing money around, I would have received the slot to drive the DBX 707. Unfortunately I’m used to prejudice when shopping and purchasing high line vehicles.\n\nWhen the SUV originally came out, I expressed interest in it and mentioned I was willing to wait for a high-performance version even though one hadn’t been announced at the time. Now that time has arrived, I’m being pushed off by the dealer. No sweat, it’s clear my business isn’t wanted and my relationship with the dealer and Aston Martin as a company is tarnished."
+    },
+    {
+      "author": "Edward Park",
+      "rating": 1,
+      "date": "10 years ago",
+      "text": "I bought a brand new 2015 Aston Martin V12 Vantage S from them.  The car had the notorious fuel lid door sticking and had to go back to the dealer several times for this.  Presented this to corporate AM and they are unwilling to take any responsibility."
+    },
+    {
+      "author": "Hedley Conway",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "They sold me a car that looked new and freshly painted but then when I drove away I realised the roof leaked and it must have been sitting there for ages with no work done to it. Disappointing really considering the money I paid."
+    },
+    {
+      "author": "Steph C",
+      "rating": 1,
+      "date": "4 months ago",
+      "text": "Terrible service department, rude and not helpful at all"
+    },
+    {
+      "author": "Sagar Poudyal",
+      "rating": 1,
+      "date": "3 years ago",
+      "text": "These people doesn't care about customers, they just focus on money."
+    },
+    {
+      "author": "strangelogic4",
+      "rating": 1,
+      "date": "6 years ago",
+      "text": "I'm sorry to hear about your poor experience. We're normally known for our white-glove service, and we regret that we missed the mark. My name is Jeff West, General Manager of Aston Martin Newport Beach. If you'd like to discuss further, please contact me directly at jwest@astonmartinnewportbeach.com."
+    },
+    {
+      "author": "Marsh Campbell",
+      "rating": 2,
+      "date": "12 years ago",
+      "text": "we bought a 2009 Aston Martin Vantage with about 11,000 miles on it.  About 1200 miles later the clutch went out - a $5000 repair.  The car was stated to have had a through inspection by the dealer in Newport Beach.  One has to question their work!  Would not go back to them."
+    }
+  ]
+}

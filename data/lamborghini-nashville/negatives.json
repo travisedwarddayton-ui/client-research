@@ -1,0 +1,21 @@
+{
+  "source": "google_maps",
+  "query": "Lamborghini Nashville, 1006 Flagpole Ct, Brentwood, TN 37027",
+  "url": "https://www.google.com/maps/place/Lamborghini+Nashville/@35.9749752,-86.8060288,17z/data=!4m8!3m7!1s0x88647bda2447a42b:0x9f0e3d4bdc603f8b!8m2!3d35.9749752!4d-86.8060288!9m1!1b1!16s%2Fg%2F11ryj8vq4l?hl=en&entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D",
+  "name": "Lamborghini Nashville",
+  "negativeCount": 2,
+  "reviews": [
+    {
+      "author": "Clay Austin",
+      "rating": 1,
+      "date": "Edited a year ago",
+      "text": "Went there genuinely asking about a car . Told me they had nfl players on multi million dollar contracts. And even they can’t get these cars."
+    },
+    {
+      "author": "Kennedy Givens",
+      "rating": 3,
+      "date": "2 years ago",
+      "text": "Blonde Receptionist was very uninviting and rude, came in to look for my father and when I asked about how the cars drove she was extremely passive aggressive. Will not be buying from Lamborghini Nashville."
+    }
+  ]
+}
